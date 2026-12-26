@@ -1,0 +1,52 @@
+/*
+ * Copyright (c) 2026 Lunaris CLO
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ */
+
+package org.lunaris.files.storage
+
+import android.content.Context
+import android.content.Intent
+import androidx.annotation.DrawableRes
+import org.lunaris.files.R
+import org.lunaris.files.provider.dropbox.createDropboxRootPath
+import org.lunaris.files.util.createIntent
+import org.lunaris.files.util.putArgs
+import java8.nio.file.Path
+import kotlinx.parcelize.Parcelize
+import kotlin.random.Random
+
+@Parcelize
+class DropboxStorage(
+    override val id: Long,
+    override val customName: String?,
+    val accountUuid: String,
+    val email: String
+) : Storage() {
+    constructor(
+        id: Long?,
+        customName: String?,
+        accountUuid: String,
+        email: String
+    ) : this(id ?: Random.nextLong(), customName, accountUuid, email)
+
+    override val iconRes: Int
+        @DrawableRes
+        get() = R.drawable.dropbox_icon_white_24dp
+
+    override fun getDefaultName(context: Context): String =
+        email.ifBlank { context.getString(R.string.storage_add_storage_dropbox) }
+
+    override val description: String
+        get() = "dropbox://$accountUuid/"
+
+    override val path: Path
+        get() = createDropboxRootPath(accountUuid)
+
+    override fun createEditIntent(): Intent =
+        AddDropboxActivity::class.createIntent().putArgs(AddDropboxDialogFragment.Args(this))
+}

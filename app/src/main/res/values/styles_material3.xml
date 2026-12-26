@@ -21,8 +21,8 @@
         <item name="singleLineTitle">false</item>
     </style>
 
-    <style name="Preference.Lightning.Category" parent="Preference.Category.Material">
-        <item name="android:layout">@layout/preference_category_lightning</item>
+    <style name="Preference.Lunaris.Category" parent="Preference.Category.Material">
+        <item name="android:layout">@layout/preference_category_lunaris</item>
     </style>
 
     <!-- Material 3 Expressive Shape Hierarchy -->
@@ -38,17 +38,17 @@
         <item name="cornerSize">28dp</item>
     </style>
 
-    <style name="ShapeAppearanceOverlay.Lightning.Pill" parent="">
+    <style name="ShapeAppearanceOverlay.Lunaris.Pill" parent="">
         <item name="cornerFamily">rounded</item>
         <item name="cornerSize">50%</item>
     </style>
 
-    <style name="ShapeAppearanceOverlay.Lightning.Card" parent="">
+    <style name="ShapeAppearanceOverlay.Lunaris.Card" parent="">
         <item name="cornerFamily">rounded</item>
         <item name="cornerSize">20dp</item>
     </style>
 
-    <style name="ShapeAppearanceOverlay.Lightning.BottomSheet" parent="">
+    <style name="ShapeAppearanceOverlay.Lunaris.BottomSheet" parent="">
         <item name="cornerFamily">rounded</item>
         <item name="cornerSizeTopLeft">28dp</item>
         <item name="cornerSizeTopRight">28dp</item>
@@ -57,7 +57,7 @@
     </style>
 
     <!-- Expressive Tonal Cards (0dp elevation, tonal container + optional AMOLED hairline) -->
-    <style name="Widget.Lightning.CardView" parent="Widget.Material3.CardView.Filled">
+    <style name="Widget.Lunaris.CardView" parent="Widget.Material3.CardView.Filled">
         <item name="android:stateListAnimator">@null</item>
         <item name="cardBackgroundColor">?colorSurfaceContainer</item>
         <item name="cardCornerRadius">20dp</item>
@@ -66,69 +66,69 @@
         <item name="strokeWidth">?cardStrokeWidth</item>
     </style>
 
-    <style name="Widget.Lightning.CardView.High" parent="Widget.Lightning.CardView">
+    <style name="Widget.Lunaris.CardView.High" parent="Widget.Lunaris.CardView">
         <item name="cardBackgroundColor">?colorSurfaceContainerHigh</item>
     </style>
 
     <!-- Expressive Dialogs & Bottom Sheets -->
-    <style name="ThemeOverlay.Lightning.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+    <style name="ThemeOverlay.Lunaris.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
         <item name="elevationOverlayEnabled">false</item>
-        <item name="alertDialogStyle">@style/MaterialAlertDialog.Lightning</item>
+        <item name="alertDialogStyle">@style/MaterialAlertDialog.Lunaris</item>
         <item name="colorSurface">?colorSurfaceContainerLow</item>
         <item name="colorSurfaceContainerHigh">?colorSurfaceContainerLow</item>
-        <item name="materialAlertDialogTitleTextStyle">@style/TextAppearance.Lightning.DialogTitle</item>
-        <item name="buttonBarPositiveButtonStyle">@style/Widget.Lightning.Button.Dialog.Positive</item>
-        <item name="buttonBarNegativeButtonStyle">@style/Widget.Lightning.Button.Dialog.Negative</item>
-        <item name="buttonBarNeutralButtonStyle">@style/Widget.Lightning.Button.Dialog.Neutral</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/TextAppearance.Lunaris.DialogTitle</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Lunaris.Button.Dialog.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Lunaris.Button.Dialog.Negative</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.Lunaris.Button.Dialog.Neutral</item>
     </style>
 
-    <style name="MaterialAlertDialog.Lightning" parent="MaterialAlertDialog.Material3">
+    <style name="MaterialAlertDialog.Lunaris" parent="MaterialAlertDialog.Material3">
         <item name="backgroundTint">?colorSurfaceContainerLow</item>
         <item name="shapeAppearance">@style/ShapeAppearance.MaterialFiles.Material3.LargeComponent</item>
     </style>
 
-    <style name="TextAppearance.Lightning.DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text">
+    <style name="TextAppearance.Lunaris.DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text">
         <item name="android:textAppearance">?textAppearanceTitleLarge</item>
         <item name="android:textColor">?colorOnSurface</item>
         <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
         <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
     </style>
 
-    <style name="Widget.Lightning.Button.Dialog.Positive" parent="Widget.Material3.Button">
-        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Lightning.Pill</item>
+    <style name="Widget.Lunaris.Button.Dialog.Positive" parent="Widget.Material3.Button">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Lunaris.Pill</item>
         <item name="android:minWidth">72dp</item>
         <item name="android:paddingStart">20dp</item>
         <item name="android:paddingEnd">20dp</item>
     </style>
 
-    <style name="Widget.Lightning.Button.Dialog.Negative" parent="Widget.Material3.Button.TextButton.Dialog">
-        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Lightning.Pill</item>
+    <style name="Widget.Lunaris.Button.Dialog.Negative" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Lunaris.Pill</item>
         <item name="android:textColor">?colorOnSurfaceVariant</item>
     </style>
 
-    <style name="Widget.Lightning.Button.Dialog.Neutral" parent="Widget.Material3.Button.TextButton.Dialog">
-        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Lightning.Pill</item>
+    <style name="Widget.Lunaris.Button.Dialog.Neutral" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Lunaris.Pill</item>
         <item name="android:textColor">?colorSecondary</item>
     </style>
 
-    <style name="ThemeOverlay.Lightning.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
-        <item name="bottomSheetStyle">@style/Widget.Lightning.BottomSheet.Modal</item>
+    <style name="ThemeOverlay.Lunaris.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Lunaris.BottomSheet.Modal</item>
     </style>
 
-    <style name="Widget.Lightning.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
-        <item name="shapeAppearance">@style/ShapeAppearanceOverlay.Lightning.BottomSheet</item>
+    <style name="Widget.Lunaris.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="shapeAppearance">@style/ShapeAppearanceOverlay.Lunaris.BottomSheet</item>
         <item name="backgroundTint">?colorSurfaceContainerLow</item>
     </style>
 
     <!-- Expressive TextInputLayout -->
-    <style name="Widget.Lightning.TextInputLayout.OutlinedBox" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+    <style name="Widget.Lunaris.TextInputLayout.OutlinedBox" parent="Widget.Material3.TextInputLayout.OutlinedBox">
         <item name="shapeAppearanceOverlay">@style/ShapeAppearance.MaterialFiles.Material3.SmallComponent</item>
         <item name="boxStrokeWidth">1.5dp</item>
         <item name="boxStrokeWidthFocused">2dp</item>
     </style>
 
     <!-- Expressive Popup Menus -->
-    <style name="Widget.Lightning.PopupMenu" parent="Widget.Material3.PopupMenu">
+    <style name="Widget.Lunaris.PopupMenu" parent="Widget.Material3.PopupMenu">
         <item name="android:popupBackground">@drawable/m3_popupmenu_background_overlay</item>
     </style>
 
@@ -145,14 +145,14 @@
     <!-- Expressive Pill Navigation Drawer Items -->
     <style name="Widget.MaterialFiles.Material3.NavigationView" parent="Widget.Material3.NavigationView">
         <item name="itemHorizontalPadding">@dimen/navigation_item_horizontal_padding_material3</item>
-        <item name="itemShapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Lightning.Pill</item>
+        <item name="itemShapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Lunaris.Pill</item>
         <item name="itemShapeInsetStart">12dp</item>
         <item name="itemShapeInsetEnd">12dp</item>
         <item name="itemShapeInsetTop">2dp</item>
         <item name="itemShapeInsetBottom">2dp</item>
-        <item name="itemShapeFillColor">@color/lightning_navigation_item_background</item>
-        <item name="itemTextColor">@color/lightning_navigation_item_text_color</item>
-        <item name="itemIconTint">@color/lightning_navigation_item_icon_tint</item>
+        <item name="itemShapeFillColor">@color/lunaris_navigation_item_background</item>
+        <item name="itemTextColor">@color/lunaris_navigation_item_text_color</item>
+        <item name="itemIconTint">@color/lunaris_navigation_item_icon_tint</item>
         <item name="itemSubtitleTextAppearance">?textAppearanceBodyMedium</item>
         <item name="itemSubtitleTextColor">@color/navigation_item_subtitle_text_color_material3</item>
         <item name="itemSubtitleTextSize">11sp</item>
@@ -160,7 +160,7 @@
         <item name="dividerVerticalPadding">@dimen/design_navigation_separator_vertical_padding</item>
     </style>
 
-    <style name="Widget.Lightning.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+    <style name="Widget.Lunaris.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
         <item name="android:color">?colorPrimaryContainer</item>
     </style>
 
@@ -179,22 +179,22 @@
         <item name="subtitleTextColor">?colorOnSurfaceVariant</item>
     </style>
 
-    <style name="TextAppearance.Lightning.Toolbar.Title" parent="TextAppearance.Material3.HeadlineSmall">
+    <style name="TextAppearance.Lunaris.Toolbar.Title" parent="TextAppearance.Material3.HeadlineSmall">
         <item name="android:textStyle">bold</item>
     </style>
 
-    <style name="Widget.Lightning.SearchView" parent="Widget.AppCompat.SearchView.ActionBar">
+    <style name="Widget.Lunaris.SearchView" parent="Widget.AppCompat.SearchView.ActionBar">
         <item name="searchHintIcon">@null</item>
         <item name="queryHint">@string/search</item>
     </style>
 
-    <style name="ThemeOverlay.Lightning.ActionBar" parent="">
+    <style name="ThemeOverlay.Lunaris.ActionBar" parent="">
         <item name="colorControlNormal">?colorOnSurface</item>
-        <item name="searchViewStyle">@style/Widget.Lightning.SearchView</item>
+        <item name="searchViewStyle">@style/Widget.Lunaris.SearchView</item>
     </style>
 
-    <style name="ThemeOverlay.Lightning.ActionBarPopup" parent="">
+    <style name="ThemeOverlay.Lunaris.ActionBarPopup" parent="">
         <item name="colorControlNormal">?colorOnSurfaceVariant</item>
-        <item name="searchViewStyle">@style/Widget.Lightning.SearchView</item>
+        <item name="searchViewStyle">@style/Widget.Lunaris.SearchView</item>
     </style>
 </resources>

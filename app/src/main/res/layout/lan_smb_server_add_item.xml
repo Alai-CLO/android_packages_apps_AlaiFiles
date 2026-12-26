@@ -2,7 +2,7 @@
 
 <!--
   ~ Copyright (c) 2021 Hai Zhang <dreaming.in.code.zh@gmail.com>
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~ All Rights Reserved.
   -->
 
@@ -17,7 +17,7 @@
     android:layout_marginBottom="6dp"
     android:paddingStart="18dp"
     android:paddingEnd="18dp"
-    android:background="@drawable/lightning_pill_container"
+    android:background="@drawable/lunaris_pill_container"
     android:backgroundTint="?colorPrimaryContainer"
     android:drawablePadding="14dp"
     android:ellipsize="end"

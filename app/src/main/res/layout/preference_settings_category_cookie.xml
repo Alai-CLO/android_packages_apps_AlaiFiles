@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <!--
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~
   ~ This program is free software: you can redistribute it and/or modify
   ~ it under the terms of the GNU General Public License as published by
@@ -38,7 +38,7 @@
             <FrameLayout
                 android:layout_width="46dp"
                 android:layout_height="46dp"
-                android:background="@drawable/lightning_cookie_8_container"
+                android:background="@drawable/lunaris_cookie_8_container"
                 android:backgroundTint="?colorPrimaryContainer">
 
                 <ImageView

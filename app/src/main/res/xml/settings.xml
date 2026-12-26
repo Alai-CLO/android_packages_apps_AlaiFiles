@@ -2,7 +2,7 @@
 
 <!--
   ~ Copyright (c) 2018 Hai Zhang <dreaming.in.code.zh@gmail.com>
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~ All Rights Reserved.
   -->
 
@@ -12,12 +12,12 @@
 
     <PreferenceCategory android:title="@string/settings_category_appearance">
 
-        <com.lightning.files.theme.LightningThemePickerPreference
+        <org.lunaris.files.theme.LunarisThemePickerPreference
             android:key="@string/pref_key_theme_mode"
             android:title="@string/settings_theme_mode_title"
             android:defaultValue="@string/pref_default_value_theme_mode" />
 
-        <com.lightning.files.settings.LocalePreference
+        <org.lunaris.files.settings.LocalePreference
             android:key="@string/pref_key_locale"
             android:title="@string/settings_locale_title" />
 
@@ -44,27 +44,27 @@
             android:summary="@string/settings_home_hide_private_folder_summary"
             android:defaultValue="@bool/pref_default_value_private_folder_hidden" />
 
-        <com.lightning.files.settings.StandardDirectoriesPreference
+        <org.lunaris.files.settings.StandardDirectoriesPreference
             android:title="@string/settings_standard_directories_title"
             android:summary="@string/settings_standard_directories_summary_empty" />
 
-        <com.lightning.files.settings.BookmarkDirectoriesPreference
+        <org.lunaris.files.settings.BookmarkDirectoriesPreference
             android:title="@string/settings_bookmark_directories_title"
             android:summary="@string/settings_bookmark_directories_summary_empty" />
     </PreferenceCategory>
 
     <PreferenceCategory android:title="@string/settings_category_storage_browsing">
 
-        <com.lightning.files.settings.DefaultDirectoryPreference
+        <org.lunaris.files.settings.DefaultDirectoryPreference
             android:key="@string/pref_key_file_list_default_directory"
             android:title="@string/settings_default_directory_title"
             app:useSimpleSummaryProvider="true" />
 
-        <com.lightning.files.settings.StoragesPreference
+        <org.lunaris.files.settings.StoragesPreference
             android:title="@string/settings_storages_title"
             android:summary="@string/settings_storages_summary_empty" />
 
-        <com.lightning.files.settings.RootStrategyPreference
+        <org.lunaris.files.settings.RootStrategyPreference
             android:key="@string/pref_key_root_strategy"
             android:title="@string/settings_root_strategy_title"
             android:defaultValue="@string/pref_default_value_root_strategy"
@@ -83,7 +83,7 @@
             android:entryValues="@array/pref_entry_values_open_apk_default_action"
             app:useSimpleSummaryProvider="true" />
 
-        <com.lightning.files.settings.CharsetPreference
+        <org.lunaris.files.settings.CharsetPreference
             android:key="@string/pref_key_archive_file_name_encoding"
             android:title="@string/settings_archive_file_name_encoding_title"
             android:defaultValue="@string/pref_default_value_archive_file_name_encoding"

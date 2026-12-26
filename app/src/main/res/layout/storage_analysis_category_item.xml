@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <!--
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~
   ~ This program is free software: you can redistribute it and/or modify
   ~ it under the terms of the GNU General Public License as published by
@@ -33,7 +33,7 @@
         <FrameLayout
             android:layout_width="44dp"
             android:layout_height="44dp"
-            android:background="@drawable/lightning_cookie_8_container"
+            android:background="@drawable/lunaris_cookie_8_container"
             android:backgroundTint="?colorPrimaryContainer">
 
             <ImageView
@@ -89,7 +89,7 @@
                 android:layout_height="6dp"
                 android:layout_marginTop="8dp"
                 android:max="100"
-                android:progressDrawable="@drawable/lightning_storage_progress_drawable" />
+                android:progressDrawable="@drawable/lunaris_storage_progress_drawable" />
         </LinearLayout>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

@@ -2,7 +2,7 @@
 
 <!--
   ~ Copyright (c) 2019 Hai Zhang <dreaming.in.code.zh@gmail.com>
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~ All Rights Reserved.
   -->
 
@@ -33,7 +33,7 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@drawable/lightning_card_item_background_low"
+                android:background="@drawable/lunaris_card_item_background_low"
                 android:gravity="center"
                 android:orientation="horizontal"
                 android:paddingHorizontal="16dp"

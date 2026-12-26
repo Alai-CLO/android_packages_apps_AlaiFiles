@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <!--
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~
   ~ This program is free software: you can redistribute it and/or modify
   ~ it under the terms of the GNU General Public License as published by
@@ -17,7 +17,7 @@
     android:background="?colorSurface"
     android:fitsSystemWindows="true">
 
-    <com.lightning.files.ui.CoordinatorAppBarLayout
+    <org.lunaris.files.ui.CoordinatorAppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="?colorAppBarSurface"
@@ -31,7 +31,7 @@
             android:layout_height="?actionBarSize"
             app:popupTheme="?actionBarPopupTheme"
             app:title="@string/storage_analysis_title" />
-    </com.lightning.files.ui.CoordinatorAppBarLayout>
+    </org.lunaris.files.ui.CoordinatorAppBarLayout>
 
     <androidx.core.widget.NestedScrollView
         android:id="@+id/scrollView"
@@ -88,7 +88,7 @@
                         android:layout_height="12dp"
                         android:layout_marginTop="14dp"
                         android:max="100"
-                        android:progressDrawable="@drawable/lightning_storage_progress_drawable" />
+                        android:progressDrawable="@drawable/lunaris_storage_progress_drawable" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -117,7 +117,7 @@
                     <ImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:background="@drawable/lightning_squircle_container_14dp"
+                        android:background="@drawable/lunaris_squircle_container_14dp"
                         android:backgroundTint="?colorSecondaryContainer"
                         android:padding="9dp"
                         android:src="@drawable/copy_icon_control_normal_24dp"
@@ -201,7 +201,7 @@
                     android:id="@+id/filterChipText"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:background="@drawable/lightning_pill_container"
+                    android:background="@drawable/lunaris_pill_container"
                     android:backgroundTint="?colorSecondaryContainer"
                     android:foreground="?selectableItemBackgroundBorderless"
                     android:paddingHorizontal="10dp"

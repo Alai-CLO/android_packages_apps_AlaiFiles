@@ -55,7 +55,7 @@
             android:paddingBottom="40dp"
             android:visibility="gone">
 
-            <com.lightning.files.ui.LightningEmptyFolderView
+            <org.lunaris.files.ui.LunarisEmptyFolderView
                 android:layout_width="168dp"
                 android:layout_height="168dp" />
 

@@ -2,7 +2,7 @@
 
 <!--
   ~ Copyright (c) 2018 Hai Zhang <dreaming.in.code.zh@gmail.com>
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~ All Rights Reserved.
   -->
 
@@ -65,7 +65,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="8dp"
-            android:background="@drawable/lightning_pill_container"
+            android:background="@drawable/lunaris_pill_container"
             android:backgroundTint="?colorSecondaryContainer"
             android:paddingHorizontal="10dp"
             android:paddingVertical="3dp"
@@ -81,7 +81,7 @@
         android:layout_marginBottom="4dp"
         app:dividerColor="?colorOutlineVariant" />
 
-    <com.lightning.files.navigation.NavigationRecyclerView
+    <org.lunaris.files.navigation.NavigationRecyclerView
         android:id="@+id/recyclerView"
         android:layout_width="wrap_content"
         android:layout_height="0dp"

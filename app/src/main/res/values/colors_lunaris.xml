@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2026 Lunaris CLO
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  -->
+
+<resources>
+    <!-- Material 3 Expressive Light Palette (Warm Biscuit & Oat) -->
+    <color name="lunaris_light_surface">#FDF8F3</color>
+    <color name="lunaris_light_surface_container_lowest">#FFFFFF</color>
+    <color name="lunaris_light_surface_container_low">#F7EFE6</color>
+    <color name="lunaris_light_surface_container">#F3E9DE</color>
+    <color name="lunaris_light_surface_container_high">#EFE3D5</color>
+    <color name="lunaris_light_surface_container_highest">#E8DAC9</color>
+    <color name="lunaris_light_on_surface">#221A14</color>
+    <color name="lunaris_light_on_surface_variant">#52443B</color>
+    <color name="lunaris_light_primary">#8D5333</color>
+    <color name="lunaris_light_on_primary">#FFFFFF</color>
+    <color name="lunaris_light_primary_container">#F3D5C2</color>
+    <color name="lunaris_light_on_primary_container">#361404</color>
+    <color name="lunaris_light_secondary">#735948</color>
+    <color name="lunaris_light_on_secondary">#FFFFFF</color>
+    <color name="lunaris_light_secondary_container">#EFE0D6</color>
+    <color name="lunaris_light_on_secondary_container">#29170C</color>
+    <color name="lunaris_light_tertiary">#006C60</color>
+    <color name="lunaris_light_on_tertiary">#FFFFFF</color>
+    <color name="lunaris_light_tertiary_container">#B9F3E7</color>
+    <color name="lunaris_light_on_tertiary_container">#00201C</color>
+    <color name="lunaris_light_outline">#847368</color>
+    <color name="lunaris_light_outline_variant">#D6C3B6</color>
+    <color name="lunaris_light_error">#BA1A1A</color>
+    <color name="lunaris_light_on_error">#FFFFFF</color>
+    <color name="lunaris_light_error_container">#FFDAD6</color>
+    <color name="lunaris_light_on_error_container">#410002</color>
+    <color name="lunaris_light_control_highlight">#248D5333</color>
+    <color name="lunaris_light_folder_icon">#8D5333</color>
+
+    <!-- Material 3 Expressive Dark Palette (Dark Cocoa & Espresso) -->
+    <color name="lunaris_dark_surface">#17120E</color>
+    <color name="lunaris_dark_surface_container_lowest">#0F0B08</color>
+    <color name="lunaris_dark_surface_container_low">#201A15</color>
+    <color name="lunaris_dark_surface_container">#28211B</color>
+    <color name="lunaris_dark_surface_container_high">#312821</color>
+    <color name="lunaris_dark_surface_container_highest">#3C3129</color>
+    <color name="lunaris_dark_on_surface">#EFE0D6</color>
+    <color name="lunaris_dark_on_surface_variant">#D6C3B6</color>
+    <color name="lunaris_dark_primary">#F2BA98</color>
+    <color name="lunaris_dark_on_primary">#4E230B</color>
+    <color name="lunaris_dark_primary_container">#6E3B1E</color>
+    <color name="lunaris_dark_on_primary_container">#FFDBC7</color>
+    <color name="lunaris_dark_secondary">#E1C0AC</color>
+    <color name="lunaris_dark_on_secondary">#402C1E</color>
+    <color name="lunaris_dark_secondary_container">#4C382B</color>
+    <color name="lunaris_dark_on_secondary_container">#F5DFD1</color>
+    <color name="lunaris_dark_tertiary">#6EE2CE</color>
+    <color name="lunaris_dark_on_tertiary">#003730</color>
+    <color name="lunaris_dark_tertiary_container">#16463F</color>
+    <color name="lunaris_dark_on_tertiary_container">#B9F5E9</color>
+    <color name="lunaris_dark_outline">#7A6A5F</color>
+    <color name="lunaris_dark_outline_variant">#52443B</color>
+    <color name="lunaris_dark_error">#FFB4AB</color>
+    <color name="lunaris_dark_on_error">#690005</color>
+    <color name="lunaris_dark_error_container">#93000A</color>
+    <color name="lunaris_dark_on_error_container">#FFDAD6</color>
+    <color name="lunaris_dark_control_highlight">#2EF2BA98</color>
+    <color name="lunaris_dark_folder_icon">#F2BA98</color>
+
+    <!-- Material 3 Expressive AMOLED Palette (True Pitch Black & Warm Shortbread) -->
+    <color name="lunaris_amoled_surface">#000000</color>
+    <color name="lunaris_amoled_surface_container_lowest">#000000</color>
+    <color name="lunaris_amoled_surface_container_low">#14100C</color>
+    <color name="lunaris_amoled_surface_container">#1C1712</color>
+    <color name="lunaris_amoled_surface_container_high">#261F19</color>
+    <color name="lunaris_amoled_surface_container_highest">#312821</color>
+    <color name="lunaris_amoled_on_surface">#EFE0D6</color>
+    <color name="lunaris_amoled_on_surface_variant">#D6C3B6</color>
+    <color name="lunaris_amoled_primary">#F2BA98</color>
+    <color name="lunaris_amoled_on_primary">#4E230B</color>
+    <color name="lunaris_amoled_primary_container">#6E3B1E</color>
+    <color name="lunaris_amoled_on_primary_container">#FFDBC7</color>
+    <color name="lunaris_amoled_secondary">#E1C0AC</color>
+    <color name="lunaris_amoled_on_secondary">#402C1E</color>
+    <color name="lunaris_amoled_secondary_container">#443226</color>
+    <color name="lunaris_amoled_on_secondary_container">#F5DFD1</color>
+    <color name="lunaris_amoled_tertiary">#6EE2CE</color>
+    <color name="lunaris_amoled_on_tertiary">#003730</color>
+    <color name="lunaris_amoled_tertiary_container">#123C36</color>
+    <color name="lunaris_amoled_on_tertiary_container">#B9F5E9</color>
+    <color name="lunaris_amoled_outline">#66584E</color>
+    <color name="lunaris_amoled_outline_variant">#423730</color>
+    <color name="lunaris_amoled_error">#FFB4AB</color>
+    <color name="lunaris_amoled_on_error">#690005</color>
+    <color name="lunaris_amoled_error_container">#93000A</color>
+    <color name="lunaris_amoled_on_error_container">#FFDAD6</color>
+    <color name="lunaris_amoled_control_highlight">#29F2BA98</color>
+
+    <!-- Active Semantic Tokens (Light default; overridden in values-night) -->
+    <color name="lunaris_surface">@color/lunaris_light_surface</color>
+    <color name="lunaris_surface_container_lowest">@color/lunaris_light_surface_container_lowest</color>
+    <color name="lunaris_surface_container_low">@color/lunaris_light_surface_container_low</color>
+    <color name="lunaris_surface_container">@color/lunaris_light_surface_container</color>
+    <color name="lunaris_surface_container_high">@color/lunaris_light_surface_container_high</color>
+    <color name="lunaris_surface_container_highest">@color/lunaris_light_surface_container_highest</color>
+    <color name="lunaris_on_surface">@color/lunaris_light_on_surface</color>
+    <color name="lunaris_on_surface_variant">@color/lunaris_light_on_surface_variant</color>
+    <color name="lunaris_primary">@color/lunaris_light_primary</color>
+    <color name="lunaris_on_primary">@color/lunaris_light_on_primary</color>
+    <color name="lunaris_primary_container">@color/lunaris_light_primary_container</color>
+    <color name="lunaris_on_primary_container">@color/lunaris_light_on_primary_container</color>
+    <color name="lunaris_secondary">@color/lunaris_light_secondary</color>
+    <color name="lunaris_on_secondary">@color/lunaris_light_on_secondary</color>
+    <color name="lunaris_secondary_container">@color/lunaris_light_secondary_container</color>
+    <color name="lunaris_on_secondary_container">@color/lunaris_light_on_secondary_container</color>
+    <color name="lunaris_tertiary">@color/lunaris_light_tertiary</color>
+    <color name="lunaris_on_tertiary">@color/lunaris_light_on_tertiary</color>
+    <color name="lunaris_tertiary_container">@color/lunaris_light_tertiary_container</color>
+    <color name="lunaris_on_tertiary_container">@color/lunaris_light_on_tertiary_container</color>
+    <color name="lunaris_outline">@color/lunaris_light_outline</color>
+    <color name="lunaris_outline_variant">@color/lunaris_light_outline_variant</color>
+    <color name="lunaris_error">@color/lunaris_light_error</color>
+    <color name="lunaris_on_error">@color/lunaris_light_on_error</color>
+    <color name="lunaris_error_container">@color/lunaris_light_error_container</color>
+    <color name="lunaris_on_error_container">@color/lunaris_light_on_error_container</color>
+    <color name="lunaris_control_highlight">@color/lunaris_light_control_highlight</color>
+    <color name="lunaris_folder_icon">@color/lunaris_light_folder_icon</color>
+    <color name="lunaris_card_stroke">@android:color/transparent</color>
+    <color name="lunaris_launcher_background">#141218</color>
+</resources>

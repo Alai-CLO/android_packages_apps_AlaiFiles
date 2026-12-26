@@ -2,7 +2,7 @@
 
 <!--
   ~ Copyright (c) 2019 Hai Zhang <dreaming.in.code.zh@gmail.com>
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~ All Rights Reserved.
   -->
 
@@ -25,7 +25,7 @@
         android:elevation="@dimen/sd_open_elevation"
         android:fitsSystemWindows="true">
 
-        <com.lightning.files.ui.ThemedSpeedDialView
+        <org.lunaris.files.ui.ThemedSpeedDialView
             android:id="@+id/speedDialView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

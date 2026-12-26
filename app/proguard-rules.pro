@@ -27,15 +27,15 @@
 }
 
 # App
--keep class com.lightning.files.** implements androidx.appcompat.view.CollapsibleActionView { *; }
--keep class com.lightning.files.provider.common.ByteString { *; }
--keep class com.lightning.files.provider.linux.syscall.** { *; }
+-keep class org.lunaris.files.** implements androidx.appcompat.view.CollapsibleActionView { *; }
+-keep class org.lunaris.files.provider.common.ByteString { *; }
+-keep class org.lunaris.files.provider.linux.syscall.** { *; }
 -keepnames class * extends java.lang.Exception
 # For Class.getEnumConstants()
 -keepclassmembers enum * {
     public static **[] values();
 }
--keepnames class com.lightning.files.** implements android.os.Parcelable
+-keepnames class org.lunaris.files.** implements android.os.Parcelable
 
 # Apache FtpServer
 -keepclassmembers class * implements org.apache.mina.core.service.IoProcessor {

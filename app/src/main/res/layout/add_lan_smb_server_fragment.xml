@@ -12,7 +12,7 @@
     android:layout_height="match_parent"
     android:fitsSystemWindows="true">
 
-    <com.lightning.files.ui.CoordinatorAppBarLayout
+    <org.lunaris.files.ui.CoordinatorAppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="?colorAppBarSurface"
@@ -37,9 +37,9 @@
                 android:layout_gravity="bottom"
                 android:indeterminate="true" />
         </FrameLayout>
-    </com.lightning.files.ui.CoordinatorAppBarLayout>
+    </org.lunaris.files.ui.CoordinatorAppBarLayout>
 
-    <com.lightning.files.ui.CoordinatorScrollingLinearLayout
+    <org.lunaris.files.ui.CoordinatorScrollingLinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
@@ -57,5 +57,5 @@
                 android:clipToPadding="false"
                 android:scrollbars="vertical" />
         </androidx.swiperefreshlayout.widget.ThemedSwipeRefreshLayout>
-    </com.lightning.files.ui.CoordinatorScrollingLinearLayout>
+    </org.lunaris.files.ui.CoordinatorScrollingLinearLayout>
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

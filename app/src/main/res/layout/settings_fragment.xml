@@ -2,7 +2,7 @@
 
 <!--
   ~ Copyright (c) 2018 Hai Zhang <dreaming.in.code.zh@gmail.com>
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~ All Rights Reserved.
   -->
 
@@ -13,7 +13,7 @@
     android:layout_height="match_parent"
     android:fitsSystemWindows="true">
 
-    <com.lightning.files.ui.CoordinatorAppBarLayout
+    <org.lunaris.files.ui.CoordinatorAppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="?colorAppBarSurface"
@@ -47,9 +47,9 @@
                 app:queryBackground="@null"
                 app:queryHint="@string/settings_search_hint" />
         </com.google.android.material.card.MaterialCardView>
-    </com.lightning.files.ui.CoordinatorAppBarLayout>
+    </org.lunaris.files.ui.CoordinatorAppBarLayout>
 
-    <com.lightning.files.ui.CoordinatorScrollingFrameLayout
+    <org.lunaris.files.ui.CoordinatorScrollingFrameLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
@@ -64,5 +64,5 @@
             android:layout_height="match_parent"
             android:background="?colorSurface"
             android:visibility="gone" />
-    </com.lightning.files.ui.CoordinatorScrollingFrameLayout>
+    </org.lunaris.files.ui.CoordinatorScrollingFrameLayout>
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

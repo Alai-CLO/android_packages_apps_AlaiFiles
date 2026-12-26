@@ -42,32 +42,32 @@
                 </com.google.android.material.textfield.TextInputEditText>
             </com.google.android.material.textfield.TextInputLayout>
 
-            <com.lightning.files.ui.ReadOnlyTextInputLayout
+            <org.lunaris.files.ui.ReadOnlyTextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:hint="@string/storage_edit_document_tree_uri">
 
-                <com.lightning.files.ui.ReadOnlyTextInputEditText
+                <org.lunaris.files.ui.ReadOnlyTextInputEditText
                     android:id="@+id/uriText"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:textIsSelectable="true" />
-            </com.lightning.files.ui.ReadOnlyTextInputLayout>
+            </org.lunaris.files.ui.ReadOnlyTextInputLayout>
 
-            <com.lightning.files.ui.ReadOnlyTextInputLayout
+            <org.lunaris.files.ui.ReadOnlyTextInputLayout
                 android:id="@+id/pathLayout"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:hint="@string/storage_edit_document_tree_path">
 
-                <com.lightning.files.ui.ReadOnlyTextInputEditText
+                <org.lunaris.files.ui.ReadOnlyTextInputEditText
                     android:id="@+id/pathText"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:textIsSelectable="true" />
-            </com.lightning.files.ui.ReadOnlyTextInputLayout>
+            </org.lunaris.files.ui.ReadOnlyTextInputLayout>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </FrameLayout>

@@ -2,7 +2,7 @@
 
 <!--
   ~ Copyright (c) 2018 Hai Zhang <dreaming.in.code.zh@gmail.com>
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~ All Rights Reserved.
   -->
 
@@ -13,7 +13,7 @@
     android:layout_height="match_parent"
     android:fitsSystemWindows="true">
 
-    <com.lightning.files.ui.CoordinatorAppBarLayout
+    <org.lunaris.files.ui.CoordinatorAppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="?colorAppBarSurface"
@@ -26,9 +26,9 @@
             android:layout_width="match_parent"
             android:layout_height="?actionBarSize"
             app:popupTheme="?actionBarPopupTheme" />
-    </com.lightning.files.ui.CoordinatorAppBarLayout>
+    </org.lunaris.files.ui.CoordinatorAppBarLayout>
 
-    <com.lightning.files.ui.CoordinatorScrollingFrameLayout
+    <org.lunaris.files.ui.CoordinatorScrollingFrameLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
@@ -48,7 +48,7 @@
                 android:orientation="vertical"
                 android:showDividers="middle">
 
-                <!-- Hero Lightning Files Brand Header -->
+                <!-- Hero Lunaris Files Brand Header -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -93,7 +93,7 @@
                         android:paddingEnd="12dp"
                         android:paddingTop="5dp"
                         android:paddingBottom="5dp"
-                        android:background="@drawable/lightning_pill_container"
+                        android:background="@drawable/lunaris_pill_container"
                         android:backgroundTint="?colorSecondaryContainer"
                         android:text="@string/app_version"
                         android:textAppearance="?textAppearanceLabelMedium"
@@ -130,7 +130,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/lightning_squircle_container_14dp"
+                                android:background="@drawable/lunaris_squircle_container_14dp"
                                 android:backgroundTint="?colorPrimaryContainer">
 
                                 <ImageView
@@ -186,7 +186,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/lightning_squircle_container_14dp"
+                                android:background="@drawable/lunaris_squircle_container_14dp"
                                 android:backgroundTint="?colorTertiaryContainer">
 
                                 <ImageView
@@ -242,7 +242,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/lightning_squircle_container_14dp"
+                                android:background="@drawable/lunaris_squircle_container_14dp"
                                 android:backgroundTint="?colorSurfaceContainerHigh">
 
                                 <ImageView
@@ -333,7 +333,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/lightning_squircle_container_14dp"
+                                android:background="@drawable/lunaris_squircle_container_14dp"
                                 android:backgroundTint="?colorSecondaryContainer">
 
                                 <ImageView
@@ -389,7 +389,7 @@
                             <FrameLayout
                                 android:layout_width="40dp"
                                 android:layout_height="40dp"
-                                android:background="@drawable/lightning_squircle_container_14dp"
+                                android:background="@drawable/lunaris_squircle_container_14dp"
                                 android:backgroundTint="?colorPrimaryContainer">
 
                                 <ImageView
@@ -432,5 +432,5 @@
                 </com.google.android.material.card.MaterialCardView>
             </LinearLayout>
         </androidx.core.widget.NestedScrollView>
-    </com.lightning.files.ui.CoordinatorScrollingFrameLayout>
+    </org.lunaris.files.ui.CoordinatorScrollingFrameLayout>
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

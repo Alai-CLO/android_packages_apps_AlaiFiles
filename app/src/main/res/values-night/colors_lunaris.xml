@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2026 Lunaris CLO
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  -->
+
+<resources>
+    <!-- Active Semantic Tokens (Dark Obsidian override) -->
+    <color name="lunaris_surface">@color/lunaris_dark_surface</color>
+    <color name="lunaris_surface_container_lowest">@color/lunaris_dark_surface_container_lowest</color>
+    <color name="lunaris_surface_container_low">@color/lunaris_dark_surface_container_low</color>
+    <color name="lunaris_surface_container">@color/lunaris_dark_surface_container</color>
+    <color name="lunaris_surface_container_high">@color/lunaris_dark_surface_container_high</color>
+    <color name="lunaris_surface_container_highest">@color/lunaris_dark_surface_container_highest</color>
+    <color name="lunaris_on_surface">@color/lunaris_dark_on_surface</color>
+    <color name="lunaris_on_surface_variant">@color/lunaris_dark_on_surface_variant</color>
+    <color name="lunaris_primary">@color/lunaris_dark_primary</color>
+    <color name="lunaris_on_primary">@color/lunaris_dark_on_primary</color>
+    <color name="lunaris_primary_container">@color/lunaris_dark_primary_container</color>
+    <color name="lunaris_on_primary_container">@color/lunaris_dark_on_primary_container</color>
+    <color name="lunaris_secondary">@color/lunaris_dark_secondary</color>
+    <color name="lunaris_on_secondary">@color/lunaris_dark_on_secondary</color>
+    <color name="lunaris_secondary_container">@color/lunaris_dark_secondary_container</color>
+    <color name="lunaris_on_secondary_container">@color/lunaris_dark_on_secondary_container</color>
+    <color name="lunaris_tertiary">@color/lunaris_dark_tertiary</color>
+    <color name="lunaris_on_tertiary">@color/lunaris_dark_on_tertiary</color>
+    <color name="lunaris_tertiary_container">@color/lunaris_dark_tertiary_container</color>
+    <color name="lunaris_on_tertiary_container">@color/lunaris_dark_on_tertiary_container</color>
+    <color name="lunaris_outline">@color/lunaris_dark_outline</color>
+    <color name="lunaris_outline_variant">@color/lunaris_dark_outline_variant</color>
+    <color name="lunaris_error">@color/lunaris_dark_error</color>
+    <color name="lunaris_on_error">@color/lunaris_dark_on_error</color>
+    <color name="lunaris_error_container">@color/lunaris_dark_error_container</color>
+    <color name="lunaris_on_error_container">@color/lunaris_dark_on_error_container</color>
+    <color name="lunaris_control_highlight">@color/lunaris_dark_control_highlight</color>
+    <color name="lunaris_folder_icon">@color/lunaris_dark_folder_icon</color>
+</resources>

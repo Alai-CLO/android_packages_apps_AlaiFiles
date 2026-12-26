@@ -1,6 +1,6 @@
-# Lightning Files
+# Alai Files
 
-File manager for LightningOS based on [Material Files](https://github.com/zhanghai/MaterialFiles).
+File manager for Alai CLO based on [Material Files](https://github.com/zhanghai/MaterialFiles).
 
 ## What it includes
 

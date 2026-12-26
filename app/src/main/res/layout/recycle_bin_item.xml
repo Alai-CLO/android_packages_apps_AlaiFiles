@@ -21,7 +21,7 @@
         <FrameLayout
             android:layout_width="42dp"
             android:layout_height="42dp"
-            android:background="@drawable/lightning_squircle_container_14dp"
+            android:background="@drawable/lunaris_squircle_container_14dp"
             android:backgroundTint="?colorSecondaryContainer">
 
             <ImageView

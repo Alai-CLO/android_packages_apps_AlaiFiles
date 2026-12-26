@@ -13,12 +13,12 @@
         android:layout_width="match_parent"
         android:fitsSystemWindows="true">
 
-        <com.lightning.files.ui.IgnoreFitsSystemWindowsFullyDraggableDrawerContentLayout
+        <org.lunaris.files.ui.IgnoreFitsSystemWindowsFullyDraggableDrawerContentLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:fitsSystemWindows="true">
 
-            <com.lightning.files.ui.PersistentBarLayout
+            <org.lunaris.files.ui.PersistentBarLayout
                 android:id="@+id/persistentBarLayout"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -38,19 +38,19 @@
                 <include layout="@layout/file_list_fragment_bottom_bar_include" />
 
                 <include layout="@layout/file_list_fragment_speed_dial_include" />
-            </com.lightning.files.ui.PersistentBarLayout>
-        </com.lightning.files.ui.IgnoreFitsSystemWindowsFullyDraggableDrawerContentLayout>
+            </org.lunaris.files.ui.PersistentBarLayout>
+        </org.lunaris.files.ui.IgnoreFitsSystemWindowsFullyDraggableDrawerContentLayout>
 
         <!--
           ~ We have to set android:fitsSystemWindows="true" here to prevent DrawerLayout from
           ~ applying the window insets as margins for this view.
           -->
-        <com.lightning.files.ui.NavigationFrameLayout
+        <org.lunaris.files.ui.NavigationFrameLayout
             android:id="@+id/navigationFragment"
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
             android:layout_gravity="start"
-            android:background="@drawable/lightning_drawer_background"
+            android:background="@drawable/lunaris_drawer_background"
             android:fitsSystemWindows="true" />
     </androidx.drawerlayout.widget.DrawerLayout>
 </merge>

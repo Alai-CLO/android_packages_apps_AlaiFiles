@@ -14,8 +14,8 @@
     <style name="Platform.Theme.MaterialFiles.Material3" parent="Platform.V23.Theme.MaterialFiles.Material3" />
     <style name="Base.Theme.MaterialFiles.Material3" parent="Platform.Theme.MaterialFiles.Material3">
 
-        <item name="actionBarTheme">@style/ThemeOverlay.Lightning.ActionBar</item>
-        <item name="actionBarPopupTheme">@style/ThemeOverlay.Lightning.ActionBarPopup</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.Lunaris.ActionBar</item>
+        <item name="actionBarPopupTheme">@style/ThemeOverlay.Lunaris.ActionBarPopup</item>
         <item name="android:colorBackground">?colorSurface</item>
         <item name="android:windowBackground">?colorSurface</item>
         <item name="dropDownListViewStyle">@style/Widget.MaterialFiles.ListView.DropDown</item>
@@ -23,44 +23,44 @@
         <item name="android:windowAllowEnterTransitionOverlap">true</item>
         <item name="android:windowAllowReturnTransitionOverlap">true</item>
 
-        <!-- LightningOS Material 3 Color Tokens -->
-        <item name="colorPrimary">@color/lightning_primary</item>
-        <item name="colorOnPrimary">@color/lightning_on_primary</item>
-        <item name="colorPrimaryContainer">@color/lightning_primary_container</item>
-        <item name="colorOnPrimaryContainer">@color/lightning_on_primary_container</item>
-        <item name="colorSecondary">@color/lightning_secondary</item>
-        <item name="colorOnSecondary">@color/lightning_on_secondary</item>
-        <item name="colorSecondaryContainer">@color/lightning_secondary_container</item>
-        <item name="colorOnSecondaryContainer">@color/lightning_on_secondary_container</item>
-        <item name="colorTertiary">@color/lightning_tertiary</item>
-        <item name="colorOnTertiary">@color/lightning_on_tertiary</item>
-        <item name="colorTertiaryContainer">@color/lightning_tertiary_container</item>
-        <item name="colorOnTertiaryContainer">@color/lightning_on_tertiary_container</item>
-        <item name="colorSurface">@color/lightning_surface</item>
-        <item name="colorSurfaceContainerLowest">@color/lightning_surface_container_lowest</item>
-        <item name="colorSurfaceContainerLow">@color/lightning_surface_container_low</item>
-        <item name="colorSurfaceContainer">@color/lightning_surface_container</item>
-        <item name="colorSurfaceContainerHigh">@color/lightning_surface_container_high</item>
-        <item name="colorSurfaceContainerHighest">@color/lightning_surface_container_highest</item>
-        <item name="colorSurfaceVariant">@color/lightning_surface_container_high</item>
-        <item name="colorOnSurface">@color/lightning_on_surface</item>
-        <item name="colorOnSurfaceVariant">@color/lightning_on_surface_variant</item>
-        <item name="colorOutline">@color/lightning_outline</item>
-        <item name="colorOutlineVariant">@color/lightning_outline_variant</item>
-        <item name="colorError">@color/lightning_error</item>
-        <item name="colorOnError">@color/lightning_on_error</item>
-        <item name="colorErrorContainer">@color/lightning_error_container</item>
-        <item name="colorOnErrorContainer">@color/lightning_on_error_container</item>
+        <!-- Lunaris CLO Material 3 Color Tokens -->
+        <item name="colorPrimary">@color/lunaris_primary</item>
+        <item name="colorOnPrimary">@color/lunaris_on_primary</item>
+        <item name="colorPrimaryContainer">@color/lunaris_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lunaris_on_primary_container</item>
+        <item name="colorSecondary">@color/lunaris_secondary</item>
+        <item name="colorOnSecondary">@color/lunaris_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/lunaris_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/lunaris_on_secondary_container</item>
+        <item name="colorTertiary">@color/lunaris_tertiary</item>
+        <item name="colorOnTertiary">@color/lunaris_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/lunaris_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/lunaris_on_tertiary_container</item>
+        <item name="colorSurface">@color/lunaris_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/lunaris_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/lunaris_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/lunaris_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/lunaris_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/lunaris_surface_container_highest</item>
+        <item name="colorSurfaceVariant">@color/lunaris_surface_container_high</item>
+        <item name="colorOnSurface">@color/lunaris_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/lunaris_on_surface_variant</item>
+        <item name="colorOutline">@color/lunaris_outline</item>
+        <item name="colorOutlineVariant">@color/lunaris_outline_variant</item>
+        <item name="colorError">@color/lunaris_error</item>
+        <item name="colorOnError">@color/lunaris_on_error</item>
+        <item name="colorErrorContainer">@color/lunaris_error_container</item>
+        <item name="colorOnErrorContainer">@color/lunaris_on_error_container</item>
         <item name="colorAccent">?colorPrimary</item>
         <item name="colorControlNormal">?colorOnSurfaceVariant</item>
-        <item name="colorControlHighlight">@color/lightning_control_highlight</item>
+        <item name="colorControlHighlight">@color/lunaris_control_highlight</item>
         <item name="android:textColorPrimary">?colorOnSurface</item>
         <item name="android:textColorSecondary">?colorOnSurfaceVariant</item>
         <item name="android:textColorLink">?colorPrimary</item>
 
-        <!-- Lightning Expressive Tokens -->
+        <!-- Lunaris Expressive Tokens -->
         <item name="colorAppBarSurface">?colorSurface</item>
-        <item name="colorCardStroke">@color/lightning_card_stroke</item>
+        <item name="colorCardStroke">@color/lunaris_card_stroke</item>
         <item name="cardStrokeWidth">0dp</item>
         <item name="colorSearchPill">?colorSurfaceContainerHigh</item>
 
@@ -73,18 +73,18 @@
         <item name="textAppearanceListItemSmall">@style/TextAppearance.MaterialFiles.Material3.ListItemSmall</item>
         <item name="android:textAppearanceListItemSmall">?textAppearanceListItemSmall</item>
         <item name="floatingActionButtonStyle">?floatingActionButtonSecondaryStyle</item>
-        <item name="materialCardViewStyle">@style/Widget.Lightning.CardView</item>
+        <item name="materialCardViewStyle">@style/Widget.Lunaris.CardView</item>
         <item name="elevationOverlayEnabled">false</item>
-        <item name="alertDialogTheme">@style/ThemeOverlay.Lightning.MaterialAlertDialog</item>
-        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Lightning.MaterialAlertDialog</item>
-        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Lightning.BottomSheetDialog</item>
-        <item name="popupMenuStyle">@style/Widget.Lightning.PopupMenu</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.Lunaris.MaterialAlertDialog</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Lunaris.MaterialAlertDialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Lunaris.BottomSheetDialog</item>
+        <item name="popupMenuStyle">@style/Widget.Lunaris.PopupMenu</item>
         <item name="navigationViewStyle">@style/Widget.MaterialFiles.Material3.NavigationView</item>
-        <item name="preferenceCategoryStyle">@style/Preference.Lightning.Category</item>
+        <item name="preferenceCategoryStyle">@style/Preference.Lunaris.Category</item>
         <item name="simpleMenuPreferenceStyle">@style/Preference.MaterialFiles.Material3.SimpleMenuPreference</item>
         <item name="switchPreferenceCompatStyle">@style/Preference.MaterialFiles.Material3.SwitchPreferenceCompat</item>
         <item name="tabStyle">@style/Widget.MaterialFiles.Material3.TabLayout</item>
-        <item name="textInputStyle">@style/Widget.Lightning.TextInputLayout.OutlinedBox</item>
+        <item name="textInputStyle">@style/Widget.Lunaris.TextInputLayout.OutlinedBox</item>
         <item name="toolbarStyle">@style/Widget.MaterialFiles.Material3.Toolbar</item>
         <item name="minTouchTargetSize">0dp</item>
     </style>
@@ -114,8 +114,8 @@
     <style name="Platform.Theme.MaterialFiles.Material3.Immersive" parent="Platform.V23.Theme.MaterialFiles.Material3.Immersive" />
     <style name="Base.Theme.MaterialFiles.Material3.Immersive" parent="Platform.Theme.MaterialFiles.Material3.Immersive">
 
-        <item name="actionBarTheme">@style/ThemeOverlay.Lightning.ActionBar</item>
-        <item name="actionBarPopupTheme">@style/ThemeOverlay.Lightning.ActionBarPopup</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.Lunaris.ActionBar</item>
+        <item name="actionBarPopupTheme">@style/ThemeOverlay.Lunaris.ActionBarPopup</item>
         <item name="android:colorBackground">?colorSurface</item>
         <item name="dropDownListViewStyle">@style/Widget.MaterialFiles.ListView.DropDown</item>
         <!-- https://developer.android.com/training/tv/start/start#transition-color -->
@@ -123,31 +123,31 @@
         <item name="android:windowAllowReturnTransitionOverlap">true</item>
         <item name="android:windowBackground">@android:color/black</item>
 
-        <item name="colorPrimary">@color/lightning_dark_primary</item>
-        <item name="colorOnPrimary">@color/lightning_dark_on_primary</item>
-        <item name="colorPrimaryContainer">@color/lightning_dark_primary_container</item>
-        <item name="colorOnPrimaryContainer">@color/lightning_dark_on_primary_container</item>
-        <item name="colorSecondary">@color/lightning_dark_secondary</item>
-        <item name="colorOnSecondary">@color/lightning_dark_on_secondary</item>
-        <item name="colorSecondaryContainer">@color/lightning_dark_secondary_container</item>
-        <item name="colorOnSecondaryContainer">@color/lightning_dark_on_secondary_container</item>
-        <item name="colorTertiary">@color/lightning_dark_tertiary</item>
-        <item name="colorOnTertiary">@color/lightning_dark_on_tertiary</item>
-        <item name="colorTertiaryContainer">@color/lightning_dark_tertiary_container</item>
-        <item name="colorOnTertiaryContainer">@color/lightning_dark_on_tertiary_container</item>
-        <item name="colorSurface">@color/lightning_dark_surface</item>
-        <item name="colorSurfaceContainerLow">@color/lightning_dark_surface_container_low</item>
-        <item name="colorSurfaceContainer">@color/lightning_dark_surface_container</item>
-        <item name="colorSurfaceContainerHigh">@color/lightning_dark_surface_container_high</item>
-        <item name="colorSurfaceContainerHighest">@color/lightning_dark_surface_container_highest</item>
-        <item name="colorOnSurface">@color/lightning_dark_on_surface</item>
-        <item name="colorOnSurfaceVariant">@color/lightning_dark_on_surface_variant</item>
-        <item name="colorOutline">@color/lightning_dark_outline</item>
-        <item name="colorOutlineVariant">@color/lightning_dark_outline_variant</item>
+        <item name="colorPrimary">@color/lunaris_dark_primary</item>
+        <item name="colorOnPrimary">@color/lunaris_dark_on_primary</item>
+        <item name="colorPrimaryContainer">@color/lunaris_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lunaris_dark_on_primary_container</item>
+        <item name="colorSecondary">@color/lunaris_dark_secondary</item>
+        <item name="colorOnSecondary">@color/lunaris_dark_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/lunaris_dark_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/lunaris_dark_on_secondary_container</item>
+        <item name="colorTertiary">@color/lunaris_dark_tertiary</item>
+        <item name="colorOnTertiary">@color/lunaris_dark_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/lunaris_dark_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/lunaris_dark_on_tertiary_container</item>
+        <item name="colorSurface">@color/lunaris_dark_surface</item>
+        <item name="colorSurfaceContainerLow">@color/lunaris_dark_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/lunaris_dark_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/lunaris_dark_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/lunaris_dark_surface_container_highest</item>
+        <item name="colorOnSurface">@color/lunaris_dark_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/lunaris_dark_on_surface_variant</item>
+        <item name="colorOutline">@color/lunaris_dark_outline</item>
+        <item name="colorOutlineVariant">@color/lunaris_dark_outline_variant</item>
         <item name="colorAccent">?colorPrimary</item>
         <item name="colorControlNormal">?colorOnSurfaceVariant</item>
-        <item name="colorControlHighlight">@color/lightning_dark_control_highlight</item>
-        <item name="colorCardStroke">@color/lightning_card_stroke</item>
+        <item name="colorControlHighlight">@color/lunaris_dark_control_highlight</item>
+        <item name="colorCardStroke">@color/lunaris_card_stroke</item>
         <item name="cardStrokeWidth">0dp</item>
         <item name="colorSearchPill">?colorSurfaceContainerHigh</item>
 
@@ -159,18 +159,18 @@
         <item name="textAppearanceListItemSmall">@style/TextAppearance.MaterialFiles.Material3.ListItemSmall</item>
         <item name="android:textAppearanceListItemSmall">?textAppearanceListItemSmall</item>
         <item name="floatingActionButtonStyle">?floatingActionButtonSecondaryStyle</item>
-        <item name="materialCardViewStyle">@style/Widget.Lightning.CardView</item>
+        <item name="materialCardViewStyle">@style/Widget.Lunaris.CardView</item>
         <item name="elevationOverlayEnabled">false</item>
-        <item name="alertDialogTheme">@style/ThemeOverlay.Lightning.MaterialAlertDialog</item>
-        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Lightning.MaterialAlertDialog</item>
-        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Lightning.BottomSheetDialog</item>
-        <item name="popupMenuStyle">@style/Widget.Lightning.PopupMenu</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.Lunaris.MaterialAlertDialog</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Lunaris.MaterialAlertDialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Lunaris.BottomSheetDialog</item>
+        <item name="popupMenuStyle">@style/Widget.Lunaris.PopupMenu</item>
         <item name="navigationViewStyle">@style/Widget.MaterialFiles.Material3.NavigationView</item>
-        <item name="preferenceCategoryStyle">@style/Preference.Lightning.Category</item>
+        <item name="preferenceCategoryStyle">@style/Preference.Lunaris.Category</item>
         <item name="simpleMenuPreferenceStyle">@style/Preference.MaterialFiles.Material3.SimpleMenuPreference</item>
         <item name="switchPreferenceCompatStyle">@style/Preference.MaterialFiles.Material3.SwitchPreferenceCompat</item>
         <item name="tabStyle">@style/Widget.MaterialFiles.Material3.TabLayout</item>
-        <item name="textInputStyle">@style/Widget.Lightning.TextInputLayout.OutlinedBox</item>
+        <item name="textInputStyle">@style/Widget.Lunaris.TextInputLayout.OutlinedBox</item>
         <item name="toolbarStyle">@style/Widget.MaterialFiles.Material3.Toolbar</item>
         <item name="minTouchTargetSize">0dp</item>
 

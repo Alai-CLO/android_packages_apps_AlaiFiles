@@ -9,15 +9,15 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <com.lightning.files.ftpserver.FtpServerStatePreference
+    <org.lunaris.files.ftpserver.FtpServerStatePreference
         android:key="@string/pref_key_ftp_server_state"
         android:disableDependentsState="true"
         android:title="@string/ftp_server_state_title" />
 
-    <com.lightning.files.ftpserver.FtpServerUrlPreference
+    <org.lunaris.files.ftpserver.FtpServerUrlPreference
         android:title="@string/ftp_server_url_title" />
 
-    <com.lightning.files.ftpserver.FtpServerAddTilePreference
+    <org.lunaris.files.ftpserver.FtpServerAddTilePreference
         android:title="@string/ftp_server_add_tile_title"
         app:isPreferenceVisible="@bool/pref_visible_ftp_server_add_tile" />
 
@@ -31,27 +31,27 @@
             android:defaultValue="@bool/pref_default_value_ftp_server_anonymous_login"
             android:disableDependentsState="true" />
 
-        <com.lightning.files.settings.DefaultIfEmptyEditTextPreference
+        <org.lunaris.files.settings.DefaultIfEmptyEditTextPreference
             android:key="@string/pref_key_ftp_server_username"
             android:title="@string/ftp_server_username_title"
             android:defaultValue="@string/pref_default_value_ftp_server_username"
             android:dependency="@string/pref_key_ftp_server_anonymous_login"
             app:useSimpleSummaryProvider="true" />
 
-        <com.lightning.files.settings.PasswordPreference
+        <org.lunaris.files.settings.PasswordPreference
             android:key="@string/pref_key_ftp_server_password"
             android:title="@string/ftp_server_password_title"
             android:dependency="@string/pref_key_ftp_server_anonymous_login"
             android:inputType="textVisiblePassword"
             app:useSimpleSummaryProvider="true" />
 
-        <com.lightning.files.settings.NonNegativeIntegerPreference
+        <org.lunaris.files.settings.NonNegativeIntegerPreference
             android:key="@string/pref_key_ftp_server_port"
             android:title="@string/ftp_server_port_title"
             android:defaultValue="@integer/pref_default_value_ftp_server_port"
             app:useSimpleSummaryProvider="true" />
 
-        <com.lightning.files.ftpserver.FtpServerHomeDirectoryPreference
+        <org.lunaris.files.ftpserver.FtpServerHomeDirectoryPreference
             android:key="@string/pref_key_ftp_server_home_directory"
             android:title="@string/ftp_server_home_directory_title"
             app:useSimpleSummaryProvider="true" />

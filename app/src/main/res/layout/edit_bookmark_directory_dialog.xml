@@ -42,17 +42,17 @@
                 </com.google.android.material.textfield.TextInputEditText>
             </com.google.android.material.textfield.TextInputLayout>
 
-            <com.lightning.files.ui.ReadOnlyTextInputLayout
+            <org.lunaris.files.ui.ReadOnlyTextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:hint="@string/navigation_edit_bookmark_directory_path">
 
-                <com.lightning.files.ui.ReadOnlyTextInputEditText
+                <org.lunaris.files.ui.ReadOnlyTextInputEditText
                     android:id="@+id/pathText"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content" />
-            </com.lightning.files.ui.ReadOnlyTextInputLayout>
+            </org.lunaris.files.ui.ReadOnlyTextInputLayout>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </FrameLayout>

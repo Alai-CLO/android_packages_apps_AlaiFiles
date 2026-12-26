@@ -2,7 +2,7 @@
 
 <!--
   ~ Copyright (c) 2020 Hai Zhang <dreaming.in.code.zh@gmail.com>
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~ All Rights Reserved.
   -->
 
@@ -12,8 +12,8 @@
     android:id="@+id/itemLayout"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="@drawable/lightning_card_item_background_low"
-    android:foreground="@drawable/lightning_card_item_foreground_16dp"
+    android:background="@drawable/lunaris_card_item_background_low"
+    android:foreground="@drawable/lunaris_card_item_foreground_16dp"
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:paddingStart="16dp"
@@ -48,7 +48,7 @@
         android:layout_width="32dp"
         android:layout_height="32dp"
         android:layout_marginStart="10dp"
-        android:background="@drawable/lightning_pill_container"
+        android:background="@drawable/lunaris_pill_container"
         android:backgroundTint="?colorPrimaryContainer"
         android:visibility="gone">
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <!--
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~
   ~ This program is free software: you can redistribute it and/or modify
   ~ it under the terms of the GNU General Public License as published by
@@ -94,7 +94,7 @@
                     <FrameLayout
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:background="@drawable/lightning_squircle_container_14dp"
+                        android:background="@drawable/lunaris_squircle_container_14dp"
                         android:backgroundTint="?colorPrimaryContainer">
 
                         <ImageView
@@ -143,7 +143,7 @@
                     <FrameLayout
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:background="@drawable/lightning_squircle_container_14dp"
+                        android:background="@drawable/lunaris_squircle_container_14dp"
                         android:backgroundTint="?colorTertiaryContainer">
 
                         <ImageView
@@ -193,7 +193,7 @@
                     <FrameLayout
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:background="@drawable/lightning_squircle_container_14dp"
+                        android:background="@drawable/lunaris_squircle_container_14dp"
                         android:backgroundTint="?colorSecondaryContainer">
 
                         <ImageView
@@ -316,7 +316,7 @@
                     <FrameLayout
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:background="@drawable/lightning_squircle_container_14dp"
+                        android:background="@drawable/lunaris_squircle_container_14dp"
                         android:backgroundTint="?colorSecondaryContainer">
 
                         <ImageView
@@ -350,7 +350,7 @@
                     <FrameLayout
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:background="@drawable/lightning_squircle_container_14dp"
+                        android:background="@drawable/lunaris_squircle_container_14dp"
                         android:backgroundTint="?colorSecondaryContainer">
 
                         <ImageView

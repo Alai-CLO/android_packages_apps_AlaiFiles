@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <!--
-  ~ Copyright (c) 2026 LightningOS
+  ~ Copyright (c) 2026 Lunaris CLO
   ~
   ~ This program is free software: you can redistribute it and/or modify
   ~ it under the terms of the GNU General Public License as published by
@@ -17,7 +17,7 @@
     android:layout_height="match_parent"
     android:fitsSystemWindows="true">
 
-    <com.lightning.files.ui.IgnoreFitsSystemWindowsFullyDraggableDrawerContentLayout
+    <org.lunaris.files.ui.IgnoreFitsSystemWindowsFullyDraggableDrawerContentLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:fitsSystemWindows="true">
@@ -26,7 +26,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent">
 
-            <com.lightning.files.ui.SplitPaneLayout
+            <org.lunaris.files.ui.SplitPaneLayout
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:orientation="horizontal">
@@ -70,7 +70,7 @@
                         android:background="?colorPrimary"
                         android:visibility="invisible" />
                 </FrameLayout>
-            </com.lightning.files.ui.SplitPaneLayout>
+            </org.lunaris.files.ui.SplitPaneLayout>
 
             <com.leinardi.android.speeddial.SpeedDialOverlayLayout
                 android:id="@+id/speedDialOverlayLayout"
@@ -86,7 +86,7 @@
                 android:elevation="@dimen/sd_open_elevation"
                 android:fitsSystemWindows="true">
 
-                <com.lightning.files.ui.ThemedSpeedDialView
+                <org.lunaris.files.ui.ThemedSpeedDialView
                     android:id="@+id/speedDialView"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -98,13 +98,13 @@
                     app:sdOverlayLayout="@id/speedDialOverlayLayout" />
             </FrameLayout>
         </FrameLayout>
-    </com.lightning.files.ui.IgnoreFitsSystemWindowsFullyDraggableDrawerContentLayout>
+    </org.lunaris.files.ui.IgnoreFitsSystemWindowsFullyDraggableDrawerContentLayout>
 
-    <com.lightning.files.ui.NavigationFrameLayout
+    <org.lunaris.files.ui.NavigationFrameLayout
         android:id="@+id/navigationFragment"
         android:layout_width="wrap_content"
         android:layout_height="match_parent"
         android:layout_gravity="start"
-        android:background="@drawable/lightning_drawer_background"
+        android:background="@drawable/lunaris_drawer_background"
         android:fitsSystemWindows="true" />
 </androidx.drawerlayout.widget.DrawerLayout>

@@ -14,9 +14,9 @@ import android.view.View;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.graphics.ColorUtils;
-import com.lightning.files.R;
-import com.lightning.files.compat.ContextCompatKt;
-import com.lightning.files.util.ContextExtensionsKt;
+import org.lunaris.files.R;
+import org.lunaris.files.compat.ContextCompatKt;
+import org.lunaris.files.util.ContextExtensionsKt;
 
 public class ThemedSwipeRefreshLayout extends SwipeRefreshLayout {
     public ThemedSwipeRefreshLayout(@NonNull Context context) {

@@ -5,7 +5,7 @@
   ~ All Rights Reserved.
   -->
 
-<com.lightning.files.ui.CheckableForegroundLinearLayout
+<org.lunaris.files.ui.CheckableForegroundLinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/itemLayout"
@@ -15,7 +15,7 @@
     android:gravity="center_vertical"
     android:orientation="vertical">
 
-    <com.lightning.files.ui.AspectRatioFrameLayout
+    <org.lunaris.files.ui.AspectRatioFrameLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginStart="12dp"
@@ -24,18 +24,18 @@
         android:duplicateParentState="true"
         app:aspectRatio="1.65">
 
-        <com.lightning.files.ui.DisabledAlphaImageView
+        <org.lunaris.files.ui.DisabledAlphaImageView
             android:id="@+id/directoryThumbnailImage"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:padding="16dp"
-            android:background="@drawable/lightning_squircle_container_14dp"
+            android:background="@drawable/lunaris_squircle_container_14dp"
             android:backgroundTint="?colorSurfaceContainerHigh"
             android:duplicateParentState="true"
             android:scaleType="fitCenter"
             android:src="@drawable/file_directory_thumbnail" />
 
-        <com.lightning.files.ui.DisabledAlphaImageView
+        <org.lunaris.files.ui.DisabledAlphaImageView
             android:id="@+id/thumbnailIconImage"
             android:layout_width="@dimen/large_icon_size"
             android:layout_height="@dimen/large_icon_size"
@@ -47,7 +47,7 @@
           ~ Can't use ShapeableImageView stroke support due to
           ~ https://github.com/material-components/material-components-android/issues/1329
           -->
-        <com.lightning.files.ui.DisabledAlphaImageView
+        <org.lunaris.files.ui.DisabledAlphaImageView
             android:id="@+id/thumbnailImage"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -61,7 +61,7 @@
             android:layout_height="match_parent"
             android:background="@drawable/file_item_grid_thumbnail_outline"
             android:duplicateParentState="true" />
-    </com.lightning.files.ui.AspectRatioFrameLayout>
+    </org.lunaris.files.ui.AspectRatioFrameLayout>
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -79,7 +79,7 @@
             android:duplicateParentState="true"
             android:padding="@dimen/touch_target_large_icon_padding">
 
-            <com.lightning.files.ui.DisabledAlphaImageView
+            <org.lunaris.files.ui.DisabledAlphaImageView
                 android:id="@+id/iconImage"
                 android:layout_width="@dimen/icon_size"
                 android:layout_height="@dimen/icon_size"
@@ -87,7 +87,7 @@
                 android:duplicateParentState="true"
                 android:scaleType="centerCrop" />
 
-            <com.lightning.files.ui.DisabledAlphaImageView
+            <org.lunaris.files.ui.DisabledAlphaImageView
                 android:id="@+id/appIconBadgeImage"
                 android:layout_width="@dimen/badge_size_plus_1dp"
                 android:layout_height="@dimen/badge_size_plus_1dp"
@@ -98,7 +98,7 @@
                 android:layout_marginBottom="-0.5dp"
                 android:duplicateParentState="true" />
 
-            <com.lightning.files.ui.DisabledAlphaImageView
+            <org.lunaris.files.ui.DisabledAlphaImageView
                 android:id="@+id/badgeImage"
                 android:layout_width="@dimen/badge_size"
                 android:layout_height="@dimen/badge_size"
@@ -106,7 +106,7 @@
                 android:background="@drawable/badge_background_18dp"
                 android:duplicateParentState="true" />
 
-            <com.lightning.files.ui.DisabledAlphaImageView
+            <org.lunaris.files.ui.DisabledAlphaImageView
                 android:layout_width="@dimen/badge_size"
                 android:layout_height="@dimen/badge_size"
                 android:layout_gravity="end|bottom"
@@ -142,4 +142,4 @@
             android:src="@drawable/more_vertical_icon_white_24dp"
             app:tint="?colorOnSurfaceVariant" />
     </LinearLayout>
-</com.lightning.files.ui.CheckableForegroundLinearLayout>
+</org.lunaris.files.ui.CheckableForegroundLinearLayout>

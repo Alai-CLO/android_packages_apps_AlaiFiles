@@ -7,7 +7,7 @@
 
 <resources>
 
-    <string name="app_name">Lightning Files</string>
+    <string name="app_name">Alai Files</string>
     <string name="launcher_app_name">Files</string>
 
     <string name="close">Close</string>
@@ -284,7 +284,7 @@
     <string name="file_create_file_title">New file</string>
     <string name="file_create_directory_title">New folder</string>
 
-    <string name="file_list_title">Lightning Files</string>
+    <string name="file_list_title">Alai Files</string>
     <plurals name="file_list_title_open_file">
         <item quantity="one">Select a file</item>
         <item quantity="other">Select files</item>
@@ -743,7 +743,7 @@
     <string name="telegram_verify_code">Verify code</string>
     <string name="telegram_verify_password">Verify password</string>
     <string name="telegram_open_portal">Open my.telegram.org</string>
-    <string name="telegram_guide_body">1. Sign in at my.telegram.org and open API development tools.\n2. Create an app (any title/short name) to get your api_id and api_hash.\n3. Enter them here with your phone number.\n4. Files are stored in a private \"LightningFiles Drive\" channel (1.9 GB/chunk, auto-split for larger files).\n\nWarning: Telegram enforces strict anti-flood rate limits (FLOOD_WAIT). Rapid bulk uploads/downloads or heavy automated transfers can trigger temporary cooldowns or account restrictions/bans under Telegram\'s Terms of Service. Use for personal backups rather than high-volume automation.</string>
+    <string name="telegram_guide_body">1. Sign in at my.telegram.org and open API development tools.\n2. Create an app (any title/short name) to get your api_id and api_hash.\n3. Enter them here with your phone number.\n4. Files are stored in a private \"AlaiFiles Drive\" channel (1.9 GB/chunk, auto-split for larger files).\n\nWarning: Telegram enforces strict anti-flood rate limits (FLOOD_WAIT). Rapid bulk uploads/downloads or heavy automated transfers can trigger temporary cooldowns or account restrictions/bans under Telegram\'s Terms of Service. Use for personal backups rather than high-volume automation.</string>
     <string name="telegram_sign_in_success">Telegram Drive connected</string>
     <string name="telegram_sign_in_error">Telegram sign-in failed</string>
 
@@ -772,7 +772,7 @@
     <string name="webdav_preset_pcloud_us">pCloud US</string>
     <string name="webdav_preset_pcloud_eu">pCloud EU</string>
     <string name="webdav_preset_guide_title">Setup Guide</string>
-    <string name="webdav_preset_guide_koofr">1. Sign in to Koofr on the web then tap your profile icon in the top right and open Preferences.\n2. Open Password in the menu and scroll down to App passwords.\n3. Enter a name for Lightning Files and tap Generate then use your Koofr email as Username and paste that password below.</string>
+    <string name="webdav_preset_guide_koofr">1. Sign in to Koofr on the web then tap your profile icon in the top right and open Preferences.\n2. Open Password in the menu and scroll down to App passwords.\n3. Enter a name for Alai Files and tap Generate then use your Koofr email as Username and paste that password below.</string>
     <string name="webdav_preset_guide_nextcloud">1. Enter your Nextcloud or ownCloud server domain in Host (for example cloud.example.com).\n2. Enter your username and the path updates automatically to /remote.php/dav/files/username/.\n3. If two factor login is enabled open Settings then Security then Devices and sessions in your browser to generate an app password and paste it below.</string>
     <string name="webdav_preset_guide_pcloud_us">1. Use webdav.pcloud.com for US region accounts.\n2. Enter your pCloud email and main account password.\n3. Note that pCloud WebDAV requires a supported plan and does not support app passwords so two factor authentication must be off.</string>
     <string name="webdav_preset_guide_pcloud_eu">1. Use ewebdav.pcloud.com for EU region accounts.\n2. Enter your pCloud email and main account password.\n3. Note that pCloud WebDAV requires a supported plan and does not support app passwords so two factor authentication must be off.</string>
@@ -1117,9 +1117,9 @@
     <string name="about_licenses_summary">GNU General Public License v3.0</string>
     <string name="about_privacy_policy_title">Privacy policy</string>
     <string name="about_privacy_policy_summary">Offline-first · Zero data collection</string>
-    <string name="privacy_policy_subtitle">Lightning Files · Offline-first &amp; Open Source</string>
+    <string name="privacy_policy_subtitle">Alai Files · Offline-first &amp; Open Source</string>
     <string name="privacy_policy_section_collection_title">No Data Collection</string>
-    <string name="privacy_policy_section_collection_body">Lightning Files does not collect, store, track, or transmit any personal information, usage analytics, crash telemetry, or advertising identifiers.</string>
+    <string name="privacy_policy_section_collection_body">Alai Files does not collect, store, track, or transmit any personal information, usage analytics, crash telemetry, or advertising identifiers.</string>
     <string name="privacy_policy_section_local_title">Local &amp; On-Device Storage</string>
     <string name="privacy_policy_section_local_body">All file browsing, search, bookmarks, archive operations, and app settings remain strictly on your device.</string>
     <string name="privacy_policy_section_network_title">Network &amp; Remote Servers</string>
@@ -1127,9 +1127,9 @@
     <string name="privacy_policy_section_privileges_title">Root &amp; Shizuku Access</string>
     <string name="privacy_policy_section_privileges_body">Optional root or Shizuku privileges are requested only when you enable them to manage protected system directories and are never used in the background.</string>
     <string name="privacy_policy_section_open_source_title">Open-Source Transparency</string>
-    <string name="privacy_policy_section_open_source_body">Lightning Files is free and open-source software licensed under the GNU General Public License v3.0.</string>
+    <string name="privacy_policy_section_open_source_body">Alai Files is free and open-source software licensed under the GNU General Public License v3.0.</string>
     <string name="about_credits_title">Credits &amp; original source</string>
-    <string name="about_credits_description">Lightning Files is built upon Material Files by Hai Zhang (GPLv3), and uses open-source libraries that require attribution and license notices:\n\n• Material Files — Hai Zhang (GNU GPL v3.0)\n• sora-editor — Rosemoe (GNU LGPL v2.1)\n• jCIFS-NG — AgNO3 (GNU LGPL v2.1)\n• dav4jvm — bitfireAT (Mozilla Public License 2.0)\n• libarchive &amp; libarchive-android — BSD-2-Clause / Apache-2.0\n• Zip4j &amp; Apache Commons Compress — Apache-2.0\n• SMBJ, SSHJ, OkHttp, Coil, Tink, Guava — Apache-2.0\n• Bouncy Castle, Shizuku-API, RikkaX — MIT License</string>
+    <string name="about_credits_description">Alai Files is built upon Material Files by Hai Zhang (GPLv3), and uses open-source libraries that require attribution and license notices:\n\n• Material Files — Hai Zhang (GNU GPL v3.0)\n• sora-editor — Rosemoe (GNU LGPL v2.1)\n• jCIFS-NG — AgNO3 (GNU LGPL v2.1)\n• dav4jvm — bitfireAT (Mozilla Public License 2.0)\n• libarchive &amp; libarchive-android — BSD-2-Clause / Apache-2.0\n• Zip4j &amp; Apache Commons Compress — Apache-2.0\n• SMBJ, SSHJ, OkHttp, Coil, Tink, Guava — Apache-2.0\n• Bouncy Castle, Shizuku-API, RikkaX — MIT License</string>
     <string name="about_sora_editor_title">sora-editor on GitHub</string>
     <string name="about_sora_editor_summary">Code editor engine · github.com/Rosemoe/sora-editor</string>
 
@@ -1217,6 +1217,10 @@
         <item>Never</item>
     </string-array>
 
-    <string name="widget_name">Lightning Files</string>
+    <string name="widget_name">Alai Files</string>
     <string name="widget_description">Swipeable storage card showing usage across device, USB and cloud storages</string>
+    <string name="default_picker_prompt_title">Set as default file picker</string>
+    <string name="default_picker_prompt_message">%1$s is currently set as the default document picker. Clear its defaults in App info so apps can use Alai Files instead.</string>
+    <string name="default_picker_prompt_open_settings">Open app info</string>
+    <string name="default_picker_prompt_not_now">Not now</string>
 </resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2026 Lunaris CLO
+  ~
+  ~ Privileged permissions matching DocumentsUI for built-in ROM integration.
+  -->
+<permissions>
+    <privapp-permissions package="org.lunaris.files">
+        <permission name="android.permission.MANAGE_DOCUMENTS" />
+        <permission name="android.permission.CHANGE_OVERLAY_PACKAGES" />
+        <permission name="android.permission.INTERACT_ACROSS_USERS" />
+        <permission name="android.permission.LOG_COMPAT_CHANGE" />
+        <permission name="android.permission.MODIFY_QUIET_MODE" />
+        <permission name="android.permission.READ_COMPAT_CHANGE_CONFIG" />
+        <permission name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND" />
+        <permission name="android.permission.READ_DEVICE_CONFIG" />
+    </privapp-permissions>
+</permissions>

@@ -19,17 +19,17 @@
     <!-- Make lint happy, although actually we never use this in a non-night configuration. -->
     <color name="color_primary_dark_black">@android:color/transparent</color>
 
-    <color name="color_primary_light">@color/lightning_light_primary</color>
-    <color name="color_primary_dark">@color/lightning_dark_primary</color>
+    <color name="color_primary_light">@color/lunaris_light_primary</color>
+    <color name="color_primary_dark">@color/lunaris_dark_primary</color>
     <color name="color_primary">@color/color_primary_light</color>
 
-    <color name="color_surface_light">@color/lightning_light_surface</color>
-    <color name="color_surface_dark">@color/lightning_dark_surface</color>
+    <color name="color_surface_light">@color/lunaris_light_surface</color>
+    <color name="color_surface_dark">@color/lunaris_dark_surface</color>
     <color name="color_surface">@color/color_surface_light</color>
 
     <color name="activity_icon_tint">@color/secondary_text_default_material_light</color>
 
-    <color name="shortcut_icon_background">@color/lightning_light_surface</color>
+    <color name="shortcut_icon_background">@color/lunaris_light_surface</color>
 
     <color name="file_icon_light_blue">#4B7BCE</color>
     <color name="file_icon_blue">#3D70C9</color>
