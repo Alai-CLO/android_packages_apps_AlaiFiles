@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_version" translatable="false">v1.2</string>
+    <string name="app_provider_authority" translatable="false">org.lunaris.files.app_provider</string>
+    <string name="file_provider_authority" translatable="false">org.lunaris.files.file_provider</string>
+    <string name="documents_provider_authority" translatable="false">org.lunaris.files.documents</string>
+</resources>
