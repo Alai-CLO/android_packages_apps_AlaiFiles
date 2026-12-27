@@ -176,7 +176,7 @@ object CloudLoopbackOAuthHelper {
                                 400,
                                 "<html><body style='font-family:sans-serif;text-align:center;padding:40px;'>" +
                                     "<h3>Authentication failed</h3>" +
-                                    "<p>You can close this tab and return to Lunaris Files.</p>" +
+                                    "<p>You can close this tab and return to Alai Files.</p>" +
                                     "</body></html>"
                             )
                             throw e
@@ -186,7 +186,7 @@ object CloudLoopbackOAuthHelper {
                             200,
                             "<html><body style='font-family:sans-serif;text-align:center;padding:40px;'>" +
                                 "<h2>Signed in</h2>" +
-                                "<p>You can close this tab and return to Lunaris Files.</p>" +
+                                "<p>You can close this tab and return to Alai Files.</p>" +
                                 "<script>setTimeout(function(){window.close();},300);</script>" +
                                 "</body></html>"
                         )

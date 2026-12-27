@@ -296,7 +296,9 @@ class TelegramClient(
         val chats = session.send(TdApi.GetChats(TdApi.ChatListMain(), 100))
         for (id in chats.chatIds) {
             val chat = runCatching { session.send(TdApi.GetChat(id)) }.getOrNull() ?: continue
-            if (chat.title == DRIVE_CHANNEL_TITLE && chat.type is TdApi.ChatTypeSupergroup) {
+            if ((chat.title == DRIVE_CHANNEL_TITLE || chat.title == LEGACY_DRIVE_CHANNEL_TITLE)
+                && chat.type is TdApi.ChatTypeSupergroup
+            ) {
                 vault.saveAccount(record.copy(endpointUrl = chat.id.toString()))
                 return chat.id
             }
@@ -307,7 +309,7 @@ class TelegramClient(
                     DRIVE_CHANNEL_TITLE,
                     false,
                     true,
-                    "Private storage channel for Lunaris Files",
+                    "Private storage channel for Alai Files",
                     null,
                     0,
                     false
@@ -323,39 +325,48 @@ class TelegramClient(
 
     private fun loadManifest(forceRefresh: Boolean): TelegramDriveManifest = manifestLock.withLock {
         if (!forceRefresh) {
-            cachedManifest?.let { return it }
+            cachedManifest?.let { if (it.entries.isNotEmpty()) return it }
             if (indexFile.exists()) {
                 runCatching {
-                    return parseManifest(indexFile.readText(StandardCharsets.UTF_8)).also {
-                        cachedManifest = it
+                    val parsed = parseManifest(indexFile.readText(StandardCharsets.UTF_8))
+                    if (parsed.entries.isNotEmpty()) {
+                        cachedManifest = parsed
+                        return parsed
                     }
                 }
             }
         }
 
         val (session, chatId) = ensureSessionAndChat()
+        var manifest = TelegramDriveManifest()
         val pinned = runBlocking {
             runCatching { session.send(TdApi.GetChatPinnedMessage(chatId)) }.getOrNull()
         }
         val doc = (pinned?.content as? TdApi.MessageDocument)?.document
-        if (pinned != null && doc != null && doc.fileName == INDEX_FILE_NAME) {
+        if (pinned != null && doc != null && isIndexFileName(doc.fileName)) {
             val downloaded = runBlocking {
-                session.send(TdApi.DownloadFile(doc.document.id, 32, 0, 0, true))
+                runCatching {
+                    session.send(TdApi.DownloadFile(doc.document.id, 32, 0, 0, true))
+                }.getOrNull()
             }
-            val localPath = downloaded.local.path
+            val localPath = downloaded?.local?.path.orEmpty()
             if (localPath.isNotEmpty() && File(localPath).exists()) {
-                val jsonText = File(localPath).readText(StandardCharsets.UTF_8)
-                val parsed = parseManifest(jsonText).copy(manifestMessageId = pinned.id)
-                indexFile.writeText(jsonText, StandardCharsets.UTF_8)
-                cachedManifest = parsed
-                syncCacheDb(parsed)
-                return parsed
+                runCatching {
+                    val jsonText = File(localPath).readText(StandardCharsets.UTF_8)
+                    manifest = parseManifest(jsonText).copy(manifestMessageId = pinned.id)
+                }
             }
         }
 
-        val fresh = TelegramDriveManifest()
-        cachedManifest = fresh
-        return fresh
+        val discovered = syncFromChatHistoryLocked(session, chatId, manifest)
+        val jsonText = serializeManifest(manifest)
+        runCatching { indexFile.writeText(jsonText, StandardCharsets.UTF_8) }
+        cachedManifest = manifest
+        syncCacheDb(manifest)
+        if (discovered > 0) {
+            runCatching { saveManifest(manifest) }
+        }
+        return manifest
     }
 
     private fun saveManifest(manifest: TelegramDriveManifest) = manifestLock.withLock {
@@ -368,7 +379,7 @@ class TelegramClient(
         val tempUpload = File(baseDir, INDEX_FILE_NAME)
         tempUpload.writeText(jsonText, StandardCharsets.UTF_8)
         val sentMsg = runBlocking {
-            session.sendDocumentAndWait(chatId, tempUpload, "LunarisFiles Drive Index")
+            session.sendDocumentAndWait(chatId, tempUpload, "AlaiFiles Drive Index")
         }
         runBlocking {
             runCatching {
@@ -383,6 +394,106 @@ class TelegramClient(
         val updated = manifest.copy(manifestMessageId = sentMsg.id)
         cachedManifest = updated
         syncCacheDb(updated)
+    }
+
+    private data class TelegramMediaInfo(
+        val fileId: Int,
+        val fileName: String,
+        val size: Long
+    )
+
+    private fun isIndexFileName(fileName: String?): Boolean =
+        fileName == INDEX_FILE_NAME || fileName == LEGACY_INDEX_FILE_NAME
+
+    private fun extractMediaInfo(msg: TdApi.Message): TelegramMediaInfo? {
+        return when (val content = msg.content) {
+            is TdApi.MessageDocument -> {
+                val doc = content.document
+                val name = doc.fileName.ifBlank { "file_${msg.id}" }
+                if (isIndexFileName(name)) return null
+                TelegramMediaInfo(doc.document.id, name, doc.document.size)
+            }
+            is TdApi.MessagePhoto -> {
+                val largest = content.photo.sizes.maxByOrNull { it.photo.size } ?: return null
+                TelegramMediaInfo(largest.photo.id, "photo_${msg.id}.jpg", largest.photo.size)
+            }
+            is TdApi.MessageVideo -> {
+                val video = content.video
+                val name = video.fileName.ifBlank { "video_${msg.id}.mp4" }
+                TelegramMediaInfo(video.video.id, name, video.video.size)
+            }
+            is TdApi.MessageAudio -> {
+                val audio = content.audio
+                val name = audio.fileName.ifBlank { "audio_${msg.id}.mp3" }
+                TelegramMediaInfo(audio.audio.id, name, audio.audio.size)
+            }
+            is TdApi.MessageVoiceNote -> {
+                val voice = content.voiceNote
+                TelegramMediaInfo(voice.voice.id, "voice_${msg.id}.ogg", voice.voice.size)
+            }
+            is TdApi.MessageAnimation -> {
+                val anim = content.animation
+                val name = anim.fileName.ifBlank { "gif_${msg.id}.mp4" }
+                TelegramMediaInfo(anim.animation.id, name, anim.animation.size)
+            }
+            else -> null
+        }
+    }
+
+    private fun uniqueRootPath(entries: Map<String, TelegramManifestEntry>, fileName: String): String {
+        val safeName = fileName.replace('/', '_').ifBlank { "file" }
+        var candidate = "/$safeName"
+        if (!entries.containsKey(candidate)) return candidate
+        val dot = safeName.lastIndexOf('.')
+        val stem = if (dot > 0) safeName.substring(0, dot) else safeName
+        val ext = if (dot > 0) safeName.substring(dot) else ""
+        var counter = 2
+        while (entries.containsKey(candidate)) {
+            candidate = "/$stem ($counter)$ext"
+            counter++
+        }
+        return candidate
+    }
+
+    private fun syncFromChatHistoryLocked(
+        session: TelegramTdSession,
+        chatId: Long,
+        manifest: TelegramDriveManifest
+    ): Int {
+        val indexedIds = manifest.entries.values.flatMapTo(HashSet()) { it.messageIds }
+        var fromMessageId = 0L
+        var added = 0
+        repeat(MAX_HISTORY_PAGES) {
+            val history = runBlocking {
+                runCatching {
+                    session.send(TdApi.GetChatHistory(chatId, fromMessageId, 0, HISTORY_PAGE_SIZE, false))
+                }.getOrNull()
+            } ?: return added
+            val messages = history.messages
+            if (messages.isEmpty()) return added
+            for (msg in messages) {
+                if (msg.sendingState != null) continue
+                if (msg.id in indexedIds) continue
+                val media = extractMediaInfo(msg) ?: continue
+                val targetPath = uniqueRootPath(manifest.entries, media.fileName)
+                manifest.entries[targetPath] = TelegramManifestEntry(
+                    path = targetPath,
+                    isDir = false,
+                    size = media.size,
+                    mtime = msg.date.toLong() * 1000L,
+                    messageIds = listOf(msg.id),
+                    chunkSizes = listOf(media.size)
+                )
+                indexedIds += msg.id
+                added++
+            }
+            val oldestId = messages.last().id
+            if (oldestId == fromMessageId || messages.size < HISTORY_PAGE_SIZE) {
+                return added
+            }
+            fromMessageId = oldestId
+        }
+        return added
     }
 
     private fun syncCacheDb(manifest: TelegramDriveManifest) {
@@ -658,14 +769,14 @@ class TelegramClient(
 
     private fun downloadChunkFile(session: TelegramTdSession, chatId: Long, messageId: Long): File {
         val msg = runBlocking { session.send(TdApi.GetMessage(chatId, messageId)) }
-        val doc = (msg.content as? TdApi.MessageDocument)?.document
-            ?: throw IOException("Telegram message $messageId has no document")
+        val media = extractMediaInfo(msg)
+            ?: throw IOException("Telegram message $messageId has no downloadable media")
         val downloaded = runBlocking {
-            session.send(TdApi.DownloadFile(doc.document.id, 32, 0, 0, true))
+            session.send(TdApi.DownloadFile(media.fileId, 32, 0, 0, true))
         }
         val path = downloaded.local.path
         if (path.isEmpty() || !File(path).exists()) {
-            throw IOException("Failed to download Telegram file ${doc.document.id}")
+            throw IOException("Failed to download Telegram file ${media.fileId}")
         }
         return File(path)
     }
@@ -833,9 +944,13 @@ class TelegramClient(
 
     companion object {
         const val PROVIDER_KEY = "telegram"
-        private const val DRIVE_CHANNEL_TITLE = "LunarisFiles Drive"
-        private const val INDEX_FILE_NAME = "lunaris_drive_index.json"
+        private const val DRIVE_CHANNEL_TITLE = "AlaiFiles Drive"
+        private const val LEGACY_DRIVE_CHANNEL_TITLE = "LunarisFiles Drive"
+        private const val INDEX_FILE_NAME = "alai_drive_index.json"
+        private const val LEGACY_INDEX_FILE_NAME = "lunaris_drive_index.json"
         private const val MAX_CHUNK_BYTES = 1_900_000_000L
         private const val SPLIT_NOTIFICATION_ID = 98421
+        private const val HISTORY_PAGE_SIZE = 100
+        private const val MAX_HISTORY_PAGES = 10
     }
 }
