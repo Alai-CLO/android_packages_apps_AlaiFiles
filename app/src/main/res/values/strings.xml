@@ -1054,7 +1054,14 @@
     <string name="theme_mode_dark">Dark</string>
     <string name="theme_mode_amoled">AMOLED</string>
     <string name="settings_theme_color_title">Theme color</string>
-    <string name="settings_theme_color_summary">Color that appears most frequently in the app</string>
+    <string name="settings_theme_color_summary">Follow system wallpaper colors or pick a custom accent</string>
+    <string name="theme_color_mode_default">Alai</string>
+    <string name="theme_color_mode_system">System</string>
+    <string name="theme_color_mode_custom">Custom</string>
+    <string name="theme_color_mode_default_summary">Warm signature Alai Files palette</string>
+    <string name="theme_color_mode_system_summary">Matches your wallpaper and system Material You colors</string>
+    <string name="theme_color_mode_custom_summary">Generates a Material 3 palette from the selected color</string>
+    <string name="theme_color_dynamic_unavailable">Dynamic colors require Android 12 or newer</string>
     <string name="settings_night_mode_title">Night mode</string>
     <string-array name="settings_night_mode_entries">
         <item>Follow system</item>

@@ -30,6 +30,7 @@ import org.lunaris.files.provider.common.getFileStore
 import org.lunaris.files.theme.ThemeMode
 import org.lunaris.files.theme.custom.CustomThemeHelper
 import org.lunaris.files.theme.custom.ThemeColor
+import org.lunaris.files.theme.custom.ThemeColorMode
 import org.lunaris.files.theme.night.NightMode
 import org.lunaris.files.theme.night.NightModeHelper
 import org.lunaris.files.ui.PreferenceFragmentCompat
@@ -202,6 +203,7 @@ class SettingsPreferenceFragment : PreferenceFragmentCompat() {
 
         val viewLifecycleOwner = viewLifecycleOwner
         Settings.THEME_MODE.observe(viewLifecycleOwner, this::onThemeModeChanged)
+        Settings.THEME_COLOR_MODE.observe(viewLifecycleOwner, this::onThemeColorModeChanged)
         Settings.THEME_COLOR.observe(viewLifecycleOwner, this::onThemeColorChanged)
         Settings.NIGHT_MODE.observe(viewLifecycleOwner, this::onNightModeChanged)
         Settings.BLACK_NIGHT_MODE.observe(viewLifecycleOwner, this::onBlackNightModeChanged)
@@ -209,6 +211,10 @@ class SettingsPreferenceFragment : PreferenceFragmentCompat() {
 
     private fun onThemeModeChanged(themeMode: ThemeMode) {
         NightModeHelper.sync()
+        CustomThemeHelper.sync()
+    }
+
+    private fun onThemeColorModeChanged(themeColorMode: ThemeColorMode) {
         CustomThemeHelper.sync()
     }
 

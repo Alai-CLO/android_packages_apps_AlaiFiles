@@ -18,6 +18,12 @@
         android:title="@string/settings_theme_mode_title"
         android:defaultValue="@string/pref_default_value_theme_mode" />
 
+    <org.lunaris.files.theme.custom.ThemeColorModePreference
+        android:key="@string/pref_key_theme_color_mode"
+        android:title="@string/settings_theme_color_title"
+        android:summary="@string/settings_theme_color_summary"
+        android:defaultValue="@string/pref_default_value_theme_color_mode" />
+
     <org.lunaris.files.settings.LocalePreference
         android:key="@string/pref_key_locale"
         android:title="@string/settings_locale_title" />

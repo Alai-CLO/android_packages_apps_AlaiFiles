@@ -24,6 +24,7 @@ import org.lunaris.files.storage.PrimaryStorageVolume
 import org.lunaris.files.storage.Storage
 import org.lunaris.files.theme.ThemeMode
 import org.lunaris.files.theme.custom.ThemeColor
+import org.lunaris.files.theme.custom.ThemeColorMode
 import org.lunaris.files.theme.night.NightMode
 import java.io.File
 
@@ -105,6 +106,12 @@ object Settings {
         EnumSettingLiveData(
             R.string.pref_key_theme_mode, R.string.pref_default_value_theme_mode,
             ThemeMode::class.java
+        )
+
+    val THEME_COLOR_MODE: SettingLiveData<ThemeColorMode> =
+        EnumSettingLiveData(
+            R.string.pref_key_theme_color_mode, R.string.pref_default_value_theme_color_mode,
+            ThemeColorMode::class.java
         )
 
     val THEME_COLOR: SettingLiveData<ThemeColor> =

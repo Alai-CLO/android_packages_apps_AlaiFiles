@@ -127,6 +127,7 @@
     <color name="lunaris_error_container">@color/lunaris_light_error_container</color>
     <color name="lunaris_on_error_container">@color/lunaris_light_on_error_container</color>
     <color name="lunaris_control_highlight">@color/lunaris_light_control_highlight</color>
+    <color name="lunaris_dynamic_control_highlight">#24888888</color>
     <color name="lunaris_folder_icon">@color/lunaris_light_folder_icon</color>
     <color name="lunaris_card_stroke">@android:color/transparent</color>
     <color name="lunaris_launcher_background">#141218</color>

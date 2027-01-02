@@ -185,4 +185,38 @@
     <style name="Theme.MaterialFiles.Material3.Black" parent="Theme.MaterialFiles.Material3.Amoled" />
     <style name="Theme.MaterialFiles.Material3.Translucent.Black" parent="Theme.MaterialFiles.Material3.Translucent.Amoled" />
     <style name="Theme.MaterialFiles.Material3.Immersive.Black" parent="Theme.MaterialFiles.Material3.Immersive.Amoled" />
+
+    <style name="ThemeOverlay.Lunaris.DynamicColors" parent="ThemeOverlay.Material3.DynamicColors.DayNight">
+        <item name="colorAccent">?colorPrimary</item>
+        <item name="colorControlHighlight">@color/lunaris_dynamic_control_highlight</item>
+        <item name="colorAppBarSurface">?colorSurface</item>
+        <item name="colorSearchPill">?colorSurfaceContainerHigh</item>
+    </style>
+
+    <style name="ThemeOverlay.Lunaris.PersonalizedColors" parent="ThemeOverlay.Material3.PersonalizedColors">
+        <item name="colorAccent">?colorPrimary</item>
+        <item name="colorControlHighlight">@color/lunaris_dynamic_control_highlight</item>
+        <item name="colorAppBarSurface">?colorSurface</item>
+        <item name="colorSearchPill">?colorSurfaceContainerHigh</item>
+    </style>
+
+    <style name="ThemeOverlay.Lunaris.AmoledSurfaces" parent="">
+        <item name="colorPrimaryDark">@color/color_primary_dark_black</item>
+        <item name="colorSurface">@color/lunaris_amoled_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/lunaris_amoled_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">#0E0E10</item>
+        <item name="colorSurfaceContainer">#161619</item>
+        <item name="colorSurfaceContainerHigh">#1F1F24</item>
+        <item name="colorSurfaceContainerHighest">#28282E</item>
+        <item name="colorSurfaceVariant">#1F1F24</item>
+        <item name="colorCardStroke">?colorOutlineVariant</item>
+        <item name="cardStrokeWidth">1dp</item>
+        <item name="colorAppBarSurface">@color/lunaris_amoled_surface</item>
+        <item name="colorSearchPill">#1F1F24</item>
+    </style>
+
+    <style name="ThemeOverlay.Lunaris.AmoledBackground" parent="">
+        <item name="android:colorBackground">@color/lunaris_amoled_surface</item>
+        <item name="android:windowBackground">@color/lunaris_amoled_surface</item>
+    </style>
 </resources>

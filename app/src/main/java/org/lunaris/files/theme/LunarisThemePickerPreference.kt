@@ -25,9 +25,13 @@ import androidx.preference.PreferenceViewHolder
 import com.google.android.material.card.MaterialCardView
 import org.lunaris.files.R
 import org.lunaris.files.compat.getColorCompat
+import org.lunaris.files.settings.Settings
+import org.lunaris.files.theme.custom.CustomThemeHelper
+import org.lunaris.files.theme.custom.ThemeColorMode
 import org.lunaris.files.util.dpToDimensionPixelSize
 import org.lunaris.files.util.getColorByAttr
 import org.lunaris.files.util.performTickHaptic
+import org.lunaris.files.util.valueCompat
 
 class LunarisThemePickerPreference : Preference {
     private var selectedMode: ThemeMode = ThemeMode.SYSTEM
@@ -115,7 +119,92 @@ class LunarisThemePickerPreference : Preference {
         val onTertiaryContainerColor: Int
         val outlineColor: Int
 
-        when (effectiveMode) {
+        val colorMode = Settings.THEME_COLOR_MODE.valueCompat
+        val themeColor = Settings.THEME_COLOR.valueCompat
+        val previewSurface: Int
+        val previewContainer: Int
+        val previewContainerHigh: Int
+        val previewOnSurface: Int
+        val previewPrimary: Int
+        val previewPrimaryContainer: Int
+        val previewOnPrimaryContainer: Int
+        val previewSecondaryContainer: Int
+        val previewOnSecondaryContainer: Int
+        val previewTertiaryContainer: Int
+        val previewOnTertiaryContainer: Int
+        val previewOutline: Int
+
+        if (colorMode != ThemeColorMode.DEFAULT) {
+            val isDark = effectiveMode != ThemeMode.LIGHT
+            val config = Configuration(context.resources.configuration).apply {
+                uiMode = (uiMode and Configuration.UI_MODE_NIGHT_MASK.inv()) or
+                    if (isDark) Configuration.UI_MODE_NIGHT_YES else Configuration.UI_MODE_NIGHT_NO
+            }
+            val themedBase = android.view.ContextThemeWrapper(
+                context.createConfigurationContext(config),
+                R.style.Theme_MaterialFiles_Material3
+            )
+            val previewContext = CustomThemeHelper.wrapContextForPreview(
+                themedBase, colorMode, themeColor
+            )
+            val useAmoled = effectiveMode == ThemeMode.AMOLED
+            previewSurface = if (useAmoled) {
+                context.getColorCompat(R.color.lunaris_amoled_surface)
+            } else {
+                previewContext.getColorByAttr(com.google.android.material.R.attr.colorSurface)
+            }
+            previewContainer = if (useAmoled) {
+                Color.parseColor("#161619")
+            } else {
+                previewContext.getColorByAttr(
+                    com.google.android.material.R.attr.colorSurfaceContainer
+                )
+            }
+            previewContainerHigh = if (useAmoled) {
+                Color.parseColor("#1F1F24")
+            } else {
+                previewContext.getColorByAttr(
+                    com.google.android.material.R.attr.colorSurfaceContainerHigh
+                )
+            }
+            previewOnSurface = previewContext.getColorByAttr(
+                com.google.android.material.R.attr.colorOnSurface
+            )
+            previewPrimary = previewContext.getColorByAttr(androidx.appcompat.R.attr.colorPrimary)
+            previewPrimaryContainer = previewContext.getColorByAttr(
+                com.google.android.material.R.attr.colorPrimaryContainer
+            )
+            previewOnPrimaryContainer = previewContext.getColorByAttr(
+                com.google.android.material.R.attr.colorOnPrimaryContainer
+            )
+            previewSecondaryContainer = previewContext.getColorByAttr(
+                com.google.android.material.R.attr.colorSecondaryContainer
+            )
+            previewOnSecondaryContainer = previewContext.getColorByAttr(
+                com.google.android.material.R.attr.colorOnSecondaryContainer
+            )
+            previewTertiaryContainer = previewContext.getColorByAttr(
+                com.google.android.material.R.attr.colorTertiaryContainer
+            )
+            previewOnTertiaryContainer = previewContext.getColorByAttr(
+                com.google.android.material.R.attr.colorOnTertiaryContainer
+            )
+            previewOutline = previewContext.getColorByAttr(
+                com.google.android.material.R.attr.colorOutlineVariant
+            )
+            surfaceColor = previewSurface
+            containerColor = previewContainer
+            containerHighColor = previewContainerHigh
+            onSurfaceColor = previewOnSurface
+            primaryColor = previewPrimary
+            primaryContainerColor = previewPrimaryContainer
+            onPrimaryContainerColor = previewOnPrimaryContainer
+            secondaryContainerColor = previewSecondaryContainer
+            onSecondaryContainerColor = previewOnSecondaryContainer
+            tertiaryContainerColor = previewTertiaryContainer
+            onTertiaryContainerColor = previewOnTertiaryContainer
+            outlineColor = previewOutline
+        } else when (effectiveMode) {
             ThemeMode.LIGHT -> {
                 surfaceColor = context.getColorCompat(R.color.lunaris_light_surface)
                 containerColor = context.getColorCompat(R.color.lunaris_light_surface_container)

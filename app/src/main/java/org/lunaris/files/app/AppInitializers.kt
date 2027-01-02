@@ -104,6 +104,8 @@ private fun initializeLiveDataObjects() {
     StorageVolumeListLiveData.value
     Settings.FILE_LIST_DEFAULT_DIRECTORY.value
     Settings.THEME_MODE.value
+    Settings.THEME_COLOR_MODE.value
+    Settings.THEME_COLOR.value
 }
 
 private fun initializeCustomTheme() {
